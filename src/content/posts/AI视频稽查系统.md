@@ -2,7 +2,7 @@
 title: AI视频稽查系统
 published: 2026-11-23
 description: AI 视频稽查
-image: 'https://cdn.wcxian.cc/img/20261123104000038.png'
+image: 'https://cdn.wcxian.cc/img/20261124095047127.png'
 tags: ['AI', '视频稽查', 'JEV']
 category: '技术分享'
 draft: false 
