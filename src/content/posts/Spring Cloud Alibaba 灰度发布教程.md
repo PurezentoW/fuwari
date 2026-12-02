@@ -2,7 +2,7 @@
 title: Spring Cloud Alibaba 灰度发布
 published: 2025-08-27
 description: 'Spring Cloud Alibaba 灰度发布教程'
-image: 'https://cdn.wcxian.cc/img/20250828152805295.png'
+image: 'https://cdn.535599.xyz/img/20250828152805295.png'
 tags: [Spring Cloud, Nacos, Gateway]
 category: '技术分享'
 draft: false 
@@ -29,7 +29,7 @@ Nacos 作为服务注册中心和配置中心
 
 [Nacos 快速开始 | Nacos 官网](https://nacos.io/docs/latest/quickstart/quick-start/)
 
-![image-20250825161754056](https://cdn.wcxian.cc/img/20250827215717662.png)
+![image-20250825161754056](https://cdn.535599.xyz/img/20250827215717662.png)
 
 1. **下载并启动 Nacos**：
 
@@ -49,13 +49,13 @@ Nacos 作为服务注册中心和配置中心
         - Linux/Mac：`sh startup.sh -m standalone`
         - Windows：`cmd startup.cmd -m standalone`
 
-      ![image-20250825164351922](https://cdn.wcxian.cc/img/20250827215555596.png)
+      ![image-20250825164351922](https://cdn.535599.xyz/img/20250827215555596.png)
 
     - 启动后，检查日志（`logs/start.out`）确认无错误，端口 8848 已监听。
 
     - 访问 Nacos 控制台：`http://localhost:8080`，默认用户名/密码为 `nacos/nacos`。如果无法访问，检查防火墙或端口占用。
 
-      ![image-20250825164517354](https://cdn.wcxian.cc/img/20250827215602342.png)
+      ![image-20250825164517354](https://cdn.535599.xyz/img/20250827215602342.png)
 
 2. **配置 Nacos**：
 
@@ -233,20 +233,20 @@ public class TestController {
     - "nacos registry, DEFAULT_GROUP my-service-v1 192.168.159.1:8081 register finished"
     - 如果看到错误，如 "ConnectException"，检查 Nacos 是否启动、地址是否正确、网络连接。
 
-  ![image-20250825170759011](https://cdn.wcxian.cc/img/20250827215611735.png)
+  ![image-20250825170759011](https://cdn.535599.xyz/img/20250827215611735.png)
 
 - 打开 Nacos 控制台 &gt; “服务管理” &gt; “服务列表”，搜索 `my-service`：
 
     - 应看到服务名称 `my-service-v1`，点击详情查看实例列表（IP:端口，如 127.0.0.1:8081）。
     - 在实例详情中，查看 “元数据” 列，应有 `version: 1.0.0`。
 
-  ![image-20250825170943848](https://cdn.wcxian.cc/img/20250827215615839.png)
+  ![image-20250825170943848](https://cdn.535599.xyz/img/20250827215615839.png)
 
 
 
 #### 重复上述步骤启动版本 1.0.1，确认两个实例均注册成功
 
-![image-20250825171138686](https://cdn.wcxian.cc/img/20250827215624205.png)
+![image-20250825171138686](https://cdn.535599.xyz/img/20250827215624205.png)
 
 ## 步骤 3：创建 Spring Cloud Gateway
 
@@ -456,7 +456,7 @@ public class GrayRoutePredicateFactory extends AbstractRoutePredicateFactory<Gra
 
 - 如果配置未加载，检查 application.yml 中的 config.server-addr 和 namespace。
 
-  ![image-20250825180823671](https://cdn.wcxian.cc/img/20250827215637510.png)
+  ![image-20250825180823671](https://cdn.535599.xyz/img/20250827215637510.png)
 
 ## 步骤 4：测试灰度发布
 
@@ -485,7 +485,7 @@ public class GrayRoutePredicateFactory extends AbstractRoutePredicateFactory<Gra
       
       ```
 
-      ![PixPin_2025-08-27_21-48-58](https://cdn.wcxian.cc/img/20250827215646568.gif)
+      ![PixPin_2025-08-27_21-48-58](https://cdn.535599.xyz/img/20250827215646568.gif)
 
       ```yaml
       - Header=gray-version, 1.0.1
@@ -505,7 +505,7 @@ public class GrayRoutePredicateFactory extends AbstractRoutePredicateFactory<Gra
       Version: 1.0.1
       ```
 
-      ![PixPin_2025-08-27_21-53-07](https://cdn.wcxian.cc/img/20250827215651089.gif)
+      ![PixPin_2025-08-27_21-53-07](https://cdn.535599.xyz/img/20250827215651089.gif)
 
       ```yaml
       routes:
@@ -654,7 +654,7 @@ management:
 
 - 测试：`curl http://localhost:8081/actuator/health`（{"status":"UP"}）
 
-  ![image-20250825195208357](https://cdn.wcxian.cc/img/20250827215658826.png)
+  ![image-20250825195208357](https://cdn.535599.xyz/img/20250827215658826.png)
 
 2. **回滚**：在 Nacos 修改 `gateway.yaml`，移除 gray_route，保存。Gateway 自动刷新，流量全回旧版。
 

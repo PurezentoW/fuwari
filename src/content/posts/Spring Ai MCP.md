@@ -2,7 +2,7 @@
 title: Spring Boot AI整合MCP实现数据库查询
 published: 2025-04-23
 description: 'springboot 整合MCP实现数据库查询'
-image: 'https://cdn.wcxian.cc/img/20250828154337417.png'
+image: 'https://cdn.535599.xyz/img/20250828154337417.png'
 tags: [AI, Spring, MCP]
 category: 技术分享
 draft: false 
@@ -16,7 +16,7 @@ lang: ''
 
 Spring AI MCP 为模型上下文协议提供 Java 和 Spring 框架集成。它使 Spring AI 应用程序能够通过标准化的接口与不同的数据源和工具进行交互，支持同步和异步通信模式。
 
-![img](https://cdn.wcxian.cc/img/20250423220003834.png)
+![img](https://cdn.535599.xyz/img/20250423220003834.png)
 
 ### Spring AI MCP 采用模块化架构，包括以下组件：
 
@@ -386,7 +386,7 @@ public class ChatController {
 
 ###  启动后会显示注册的工具
 
-![image-20250423180556833](https://cdn.wcxian.cc/img/20250423220022381.png)
+![image-20250423180556833](https://cdn.535599.xyz/img/20250423220022381.png)
 
 ## 五、功能验证
 
@@ -394,29 +394,29 @@ public class ChatController {
 
 **示例1：帮我查询叫王xx的人**
 
-![image-20250423183435757](https://cdn.wcxian.cc/img/20250423220025923.png)
+![image-20250423183435757](https://cdn.535599.xyz/img/20250423220025923.png)
 
 **示例2：技术部有少个人，查到前2个人的信息给我**
 
-![image-20250423183653190](https://cdn.wcxian.cc/img/20250423220028884.png)
+![image-20250423183653190](https://cdn.535599.xyz/img/20250423220028884.png)
 
 **示例3：帮我查询快进商店体验店的可口可乐500ml多少钱**
 
-![image-20250423184129949](https://cdn.wcxian.cc/img/20250423220326949.png)
+![image-20250423184129949](https://cdn.535599.xyz/img/20250423220326949.png)
 
 **示例4：帮我查询快进商店体验店的可乐第二页，每页5条数据**
 
-![image-20250423220248024](https://cdn.wcxian.cc/img/20250423220329719.png)
+![image-20250423220248024](https://cdn.535599.xyz/img/20250423220329719.png)
 
 **示例5：帮我查询快进商店体验店的有多少种可乐**
 
-![image-20250423215921085](https://cdn.wcxian.cc/img/20250423220332930.png)
+![image-20250423215921085](https://cdn.535599.xyz/img/20250423220332930.png)
 
 代码流程
 
-![image-20250423184447352](https://cdn.wcxian.cc/img/20250423220335696.png)
+![image-20250423184447352](https://cdn.535599.xyz/img/20250423220335696.png)
 
-![image-20250423184541828](https://cdn.wcxian.cc/img/20250423220338009.png)
+![image-20250423184541828](https://cdn.535599.xyz/img/20250423220338009.png)
 
 ------
 

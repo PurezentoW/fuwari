@@ -2,7 +2,7 @@
 title: Skills 在 Spring Boot 中的应用
 published: 2026-02-11
 description: Anthropic Skills 为 Spring Boot 应用带来了全新的 AI 能力扩展方式。本文详细介绍 Skills 的概念、架构设计、实现方式及实践案例。
-image: https://cdn.wcxian.cc/img/20260211120452504.png
+image: https://cdn.535599.xyz/img/20260211120452504.png
 tags: [Spring Boot, AI, Skills]
 category: '技术分享'
 draft: false
@@ -24,7 +24,7 @@ lang: zh-CN
 
 ### 核心特性
 
-![PixPin_2026-01-25_13-48-58](https://cdn.wcxian.cc/img/20260125143135908.png)
+![PixPin_2026-01-25_13-48-58](https://cdn.535599.xyz/img/20260125143135908.png)
 
 Skills 可以理解为包含以下内容的**文件夹**：
 
@@ -35,11 +35,11 @@ Skills 可以理解为包含以下内容的**文件夹**：
 
 比如这是一个需求分析的技能目录
 
-![PixPin_2026-01-25_13-39-37](https://cdn.wcxian.cc/img/20260125143141433.png)
+![PixPin_2026-01-25_13-39-37](https://cdn.535599.xyz/img/20260125143141433.png)
 
 这是skill.md的内容
 
-![PixPin_2026-01-25_14-29-17](https://cdn.wcxian.cc/img/20260125143144841.png)
+![PixPin_2026-01-25_14-29-17](https://cdn.535599.xyz/img/20260125143144841.png)
 
 这些技能可以被 Claude **动态发现和加载**，分为两种类型：
 
@@ -106,37 +106,37 @@ Skills 在实际业务中的应用场景非常广泛：
 
 这里面他包含了一个技能文档和2个python脚本
 
-![PixPin_2026-01-25_14-25-17](https://cdn.wcxian.cc/img/20260125143150642.png)
+![PixPin_2026-01-25_14-25-17](https://cdn.535599.xyz/img/20260125143150642.png)
 
 我找了一个腾讯2025年中期报告，让他分析一下
 
 https://static.www.tencent.com/uploads/2025/08/26/00175ef813605d01873b4a533131aed0.pdf
 
-![image-20260211102740636](https://cdn.wcxian.cc/img/20260211102752855.png)
+![image-20260211102740636](https://cdn.535599.xyz/img/20260211102752855.png)
 
 使用Claude Code ，直接让他分析，会自己根据你的提示词调用skills，也可以显性的调用用**/analyzing-financial-statements**
 
-![PixPin_2026-01-25_14-39-05](https://cdn.wcxian.cc/img/20260125150237015.png)
+![PixPin_2026-01-25_14-39-05](https://cdn.535599.xyz/img/20260125150237015.png)
 
 出现了这个skill就代表他开始使用技能了
 
 这边他创建了2个python脚本来计算
 
-![PixPin_2026-01-25_14-41-27](https://cdn.wcxian.cc/img/20260125150240005.png)
+![PixPin_2026-01-25_14-41-27](https://cdn.535599.xyz/img/20260125150240005.png)
 
-![PixPin_2026-01-25_14-43-52](https://cdn.wcxian.cc/img/20260125150242155.png)
+![PixPin_2026-01-25_14-43-52](https://cdn.535599.xyz/img/20260125150242155.png)
 
 最终生成一个md文档
 
-![PixPin_2026-01-25_15-01-32](https://cdn.wcxian.cc/img/20260125150245108.png)
+![PixPin_2026-01-25_15-01-32](https://cdn.535599.xyz/img/20260125150245108.png)
 
 ### 场景二：使用UI UX Pro Max Skills 设计一个天气卡片
 
 [UI/UX Pro Max - AI-Powered Design Intelligence](https://www.uupm.cc/)
 
-![image-20260211104206297](https://cdn.wcxian.cc/img/20260211104233076.png)
+![image-20260211104206297](https://cdn.535599.xyz/img/20260211104233076.png)
 
-![image-20260211104447344](https://cdn.wcxian.cc/img/20260211110814958.png)
+![image-20260211104447344](https://cdn.535599.xyz/img/20260211110814958.png)
 
 ```shell
 # 全局安装 CLI 工具
@@ -157,7 +157,7 @@ uipro init --ai all         # 所有 AI 助手
 
 这时候就会在你的项目目录下生成skills文件夹，包含提示词和python脚本
 
-![image-20260211110709421](https://cdn.wcxian.cc/img/20260211110819386.png)
+![image-20260211110709421](https://cdn.535599.xyz/img/20260211110819386.png)
 
 ```
 你是一位就职于苹果公司的顶级前端工程师。请创建一个包含CSS和JavaScript的HTML文件，用于生成动画天气卡片。卡片需要以不同动画效果直观展示以下天气状况：
@@ -172,13 +172,13 @@ uipro init --ai all         # 所有 AI 助手
 将前端显示效果优化得更精致流畅，打造出价值20元/月的精品天气应用既视感。
 ```
 
-![image-20260211105131650](https://cdn.wcxian.cc/img/20260211110822545.png)
+![image-20260211105131650](https://cdn.535599.xyz/img/20260211110822545.png)
 
-![image-20260211105900047](https://cdn.wcxian.cc/img/20260211110825693.png)
+![image-20260211105900047](https://cdn.535599.xyz/img/20260211110825693.png)
 
 生成的效果
 
-![PixPin_2026-02-11_11-04-39](https://cdn.wcxian.cc/img/20260211110828315.gif)
+![PixPin_2026-02-11_11-04-39](https://cdn.535599.xyz/img/20260211110828315.gif)
 
 ---
 
@@ -564,7 +564,7 @@ public class DataAnalysisController {
 
 启动 Spring Boot 应用，观察日志输出：
 
-![img](https://cdn.wcxian.cc/img/20260125154021828.png)
+![img](https://cdn.535599.xyz/img/20260125154021828.png)
 
 ### 4.2 测试案例
 
@@ -581,9 +581,9 @@ POST /api/data-analysis/chat
 
 **AI 响应：**
 
-![PixPin_2026-01-25_15-48-40](https://cdn.wcxian.cc/img/20260125160249313.png)
+![PixPin_2026-01-25_15-48-40](https://cdn.535599.xyz/img/20260125160249313.png)
 
-![img](https://cdn.wcxian.cc/img/20260125160253021.png)
+![img](https://cdn.535599.xyz/img/20260125160253021.png)
 
 **测试2：生成报表**
 
@@ -598,7 +598,7 @@ POST /api/data-analysis/chat
 
 **AI 响应：**
 
-![img](https://cdn.wcxian.cc/img/20260125160257380.png)
+![img](https://cdn.535599.xyz/img/20260125160257380.png)
 
 **测试3：导出 Excel**
 
@@ -613,11 +613,11 @@ POST /api/data-analysis/chat
 
 **AI 响应：**
 
-![PixPin_2026-01-25_15-50-13](https://cdn.wcxian.cc/img/20260125160300353.png)
+![PixPin_2026-01-25_15-50-13](https://cdn.535599.xyz/img/20260125160300353.png)
 
 导出的表格
 
-![PixPin_2026-01-25_15-51-35](https://cdn.wcxian.cc/img/20260125160303391.png)
+![PixPin_2026-01-25_15-51-35](https://cdn.535599.xyz/img/20260125160303391.png)
 
 ### 4.3 执行流程图
 

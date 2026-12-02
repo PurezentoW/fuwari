@@ -2,7 +2,7 @@
 title: ClickHouse 进阶
 published: 2026-08-26
 description: 'ClickHouse X Kafka'
-image: 'https://cdn.wcxian.cc/img/20260826222239093.png'
+image: 'https://cdn.535599.xyz/img/20260826222239093.png'
 tags: ['ClickHouse', 'OLAP', '数据库']
 category: '技术分享'
 draft: false 
@@ -53,7 +53,7 @@ lang: zh-CN
 
 典型链路如下：
 
-![165d42ba-4ea6-4040-88af-2d247bb17b86](https://cdn.wcxian.cc/img/20260826204855473.png)
+![165d42ba-4ea6-4040-88af-2d247bb17b86](https://cdn.535599.xyz/img/20260826204855473.png)
 
 设计指标前，先明确四件事：事实是什么、使用 `event_time` 还是 `ingest_time`、如何去重、迟到数据何时回补。否则查询再快，结果也未必能用于经营和对账。
 
@@ -63,7 +63,7 @@ lang: zh-CN
 
 Kafka 负责传输、缓冲和重放；ClickHouse 负责落地和分析。常见链路是：
 
-![c7e5c2ba-4f83-4a2c-9070-0e3a83719183](https://cdn.wcxian.cc/img/20260826205645548.png)
+![c7e5c2ba-4f83-4a2c-9070-0e3a83719183](https://cdn.535599.xyz/img/20260826205645548.png)
 
 ### 1.1 关键概念
 
@@ -250,7 +250,7 @@ WHERE length(_error) > 0;      -- 只要包含错误信息，就自动分流
 
 配置完成后，正常消息照常进入 `store_events`，坏消息自动进入 `ods_kafka_dead_letter`，互不影响。
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20260825163012320.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20260825163012320.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 物化视图适合字段映射、默认值和简单 JSON 提取，不适合复杂 Join 或完整 ETL。流量突增时，应先看 Partition、写入批次、Part、Merge 和磁盘 IO，再决定扩消费者、扩分片还是前移清洗。
 
@@ -411,7 +411,7 @@ GROUP BY hour;
 
 在生产环境（千万级数据）中，这个差距会被放大到**数百倍甚至上千倍**（明细表扫几万个 Granule，聚合表只扫十几个）。
 
-![image-20260825180003865](https://cdn.wcxian.cc/img/20260825180005306.png)
+![image-20260825180003865](https://cdn.535599.xyz/img/20260825180005306.png)
 
 ### 2.3 迟到数据与指标口径
 
@@ -487,7 +487,7 @@ WHERE tenant_id = 'tenant-a'      -- 注意：投影定义中没有 tenant_id，
 GROUP BY store_id, event_date;
 ```
 
-![image-20260825202556549](https://cdn.wcxian.cc/img/20260825202558164.png)
+![image-20260825202556549](https://cdn.535599.xyz/img/20260825202558164.png)
 
 ---
 
@@ -551,9 +551,9 @@ WHERE toDate(event_time) >= '2026-07-01'
   AND event_name = 'payment_success';
 ```
 
-![image-20260825223511650](https://cdn.wcxian.cc/img/20260825223539842.png)
+![image-20260825223511650](https://cdn.535599.xyz/img/20260825223539842.png)
 
-![image-20260825223949146](https://cdn.wcxian.cc/img/20260825223950925.png)
+![image-20260825223949146](https://cdn.535599.xyz/img/20260825223950925.png)
 
 改为只取需要的列，直接过滤日期、租户和排序键前缀：
 
@@ -568,9 +568,9 @@ GROUP BY store_id
 ORDER BY payment_count DESC;
 ```
 
-![image-20260825223532213](https://cdn.wcxian.cc/img/20260825223543508.png)
+![image-20260825223532213](https://cdn.535599.xyz/img/20260825223543508.png)
 
-![image-20260825223902241](https://cdn.wcxian.cc/img/20260825224031790.png)
+![image-20260825223902241](https://cdn.535599.xyz/img/20260825224031790.png)
 
 用 `EXPLAIN indexes = 1` 验证分区、Part 和 Granule 是否被裁剪，输出大致是（数字为示例，取决于数据量和分区状态）：
 
@@ -693,7 +693,7 @@ LIMIT 10;
 
 结果大致是（`query` 字段过长时可用 `substring(query, 1, 80)` 截断展示）：
 
-![image-20260826203340446](https://cdn.wcxian.cc/img/20260826203342354.png)
+![image-20260826203340446](https://cdn.535599.xyz/img/20260826203342354.png)
 
 发现扫描量大的 SQL 后，按“补时间条件、补租户条件、减少列、检查排序键、改查聚合表”的顺序处理，并对比明细表和聚合表的 `read_rows`、`read_bytes` 与耗时。
 
@@ -747,7 +747,7 @@ TTL 通常随后台合并异步执行，不是立即删除：可以查询 `syste
 
 这个案例用少量固定数据展示完整效果：统计门店进店 UV、支付订单、支付失败和转化率，发现异常门店后继续下钻设备和软件版本。演示时直接 INSERT，生产环境则由 Kafka 链路写入同一张明细表。
 
-![2d5475b4-04d7-401d-ad64-12ffa53830f3](https://cdn.wcxian.cc/img/20260826210122254.png)
+![2d5475b4-04d7-401d-ad64-12ffa53830f3](https://cdn.535599.xyz/img/20260826210122254.png)
 
 ### 6.1 准备演示数据
 
@@ -809,7 +809,7 @@ ORDER BY conversion_rate_pct DESC;   -- 按转化率从高到低排序
 | `store-hz-001` |       3 |        2 |        1 | 66.67% |
 | `store-hz-002` |       2 |        0 |        2 |     0% |
 
-![image-20260826203821525](https://cdn.wcxian.cc/img/20260826203824376.png)
+![image-20260826203821525](https://cdn.535599.xyz/img/20260826203824376.png)
 
 ### 6.3 下钻异常设备
 
@@ -852,7 +852,7 @@ ORDER BY
     max_cost_ms DESC;       -- 若失败次数相同，耗时最大的排前面，优先解决性能瓶颈
 ```
 
-![image-20260826204121513](https://cdn.wcxian.cc/img/20260826204335907.png)
+![image-20260826204121513](https://cdn.535599.xyz/img/20260826204335907.png)
 
 结果会显示 `store-hz-002` 的 `pos-03`、版本 `2.4.2` 和 `PAY_TIMEOUT` 集中出现。后续可以暂停版本灰度、检查设备网络、回滚支付 SDK，并继续观察转化率是否恢复。
 
@@ -906,7 +906,7 @@ ORDER BY hour, event_name;
 
 页面上的指标需要标注口径：看板展示的是近实时值（数据进入即累计），财务对账使用最终快照；两者不一致时，先核对事件是否补写、是否重复，再判断是不是口径差异。
 
-![image-20260826204204264](https://cdn.wcxian.cc/img/20260826204332703.png)
+![image-20260826204204264](https://cdn.535599.xyz/img/20260826204332703.png)
 
 
 

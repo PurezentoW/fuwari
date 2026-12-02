@@ -2,7 +2,7 @@
 title: MapStruct
 published: 2023-12-28
 description: MapStruct的使用
-image: 'https://cdn.wcxian.cc/img/20260326105308839.png'
+image: 'https://cdn.535599.xyz/img/20260326105308839.png'
 tags: [JAVA]
 category: '技术分享'
 draft: false 

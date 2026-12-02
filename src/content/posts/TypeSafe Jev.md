@@ -2,7 +2,7 @@
 title: TypeSafe Jev
 published: 2026-10-28
 description: TypeSafe-Jev 的应用
-image: 'https://cdn.wcxian.cc/img/20261028225839732.png'
+image: 'https://cdn.535599.xyz/img/20261028225839732.png'
 tags: ['AI', 'TypeSafe', 'Jev']
 category: '技术分享'
 draft: false 
@@ -54,7 +54,7 @@ TypeSafe AI 于 2026 年 9 月从 stealth 走出，创始人 Diogo Almeida、Sas
 
 选型的第一步不是看谁更强，而是先问：**这个任务需要的是"说"，还是"判断"？**
 
-![image-20261026150345179](https://cdn.wcxian.cc/img/20261026150354407.png)
+![image-20261026150345179](https://cdn.535599.xyz/img/20261026150354407.png)
 
 > **凡是你要写一段代码去解析模型输出的地方，那个位置就是 Jev 该待的地方。**
 
@@ -191,7 +191,7 @@ Noul 有个读法上的坑：**0.5 附近不是"中等"，而是"说不清"**，
 
 ### 3.4 三种原语对照
 
-![image-20261026152023298](https://cdn.wcxian.cc/img/20261026152025971.png)
+![image-20261026152023298](https://cdn.535599.xyz/img/20261026152025971.png)
 
 选型时反过来想更顺：**代码里要 switch 一句话就选 Choice，要 if 一个条件就选 Noul，要跟阈值比大小就选 Score。**
 
@@ -417,13 +417,13 @@ Jev 不生成解释文本，第一次用的人很容易想"逼"它说理由。**
 
 另外，`has_unpaid_blocker` 的 criteria 我们写的是"存在未支付订单**且金额超过门店允许挂账的额度**"。这个"额度"是我们自己的业务规则，写进 criteria 之后，模型是在**我们的规则下**判断，而不是自己猜什么叫"欠款"。**把业务规则写进 criteria，是让输出可解释的关键手段。**
 
-![PixPin_2026-10-27_23-07-41](https://cdn.wcxian.cc/img/20261027231153592.png)
+![PixPin_2026-10-27_23-07-41](https://cdn.535599.xyz/img/20261027231153592.png)
 
 ### 5.3 场景二：订单核对（批量链路）
 
 主战场，量最大的场景。这里补一个设计上的点：**我们把"证据链的互相印证"也做成了一个独立问题。** 上面 4.1 的 state 里，视觉识别本身只有 0.71 的置信度，而且称重差值和视觉结果对不上（差 35 克）。我们不是把这些数丢给模型让它自己感受，而是**显式构造一个 Noul 去问它"两个独立信号是否互相印证"**。这样"证据是否充分"就成一个能被单独审计的信号——当它返回 0.4 的时候，我们知道这一单该转人工，跟它最终判定是漏付还是多付无关。
 
-![PixPin_2026-10-27_23-08-07](https://cdn.wcxian.cc/img/20261027231150425.png)
+![PixPin_2026-10-27_23-08-07](https://cdn.535599.xyz/img/20261027231150425.png)
 
 ### 5.4 场景三：异常事件分诊（值班链路）
 
@@ -446,17 +446,17 @@ reply_now (noul)：是否应该先立刻回复顾客安抚，而不是等处理�
 
 这是典型的"信息都在字面里、但需要判断"的问题。人类客服看这段文字会立刻回一句"我在，马上帮您看"，但纯规则系统不会——规则里没有"顾客情绪急就先回一句"这条。做成 Noul，等于**把客服的肌肉记忆固化进了系统**。
 
-![PixPin_2026-10-27_23-09-03](https://cdn.wcxian.cc/img/20261027231138347.png)
+![PixPin_2026-10-27_23-09-03](https://cdn.535599.xyz/img/20261027231138347.png)
 
 ## 6. 本地调试台
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20261027231210051.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20261027231210051.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 ---
 
 ## 7. 成本、延迟与边界
 
-![image-20261028000710309](https://cdn.wcxian.cc/img/20261028000757317.png)
+![image-20261028000710309](https://cdn.535599.xyz/img/20261028000757317.png)
 
 ## 8. 总结
 

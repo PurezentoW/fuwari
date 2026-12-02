@@ -2,7 +2,7 @@
 title: '从 Harness Engineering 到 Trellis '
 published: 2026-05-27
 description: '探讨 Harness Engineering 理念与 Trellis 框架'
-image: 'https://cdn.wcxian.cc/img/20260527213209305.png'
+image: 'https://cdn.535599.xyz/img/20260527213209305.png'
 tags: ['AI Coding', 'Trellis', 'Harness Engineering']
 category: '技术分享'
 draft: false
@@ -51,7 +51,7 @@ Anthropic 在描述 Claude Code 的设计哲学时，有一句非常关键的话
 
 这句话点出了 Harness Engineering 的三个核心洞察：
 
-![ChatGPT Image 2026年5月24日 15_49_52](https://cdn.wcxian.cc/img/20260524155011709.png)
+![ChatGPT Image 2026年5月24日 15_49_52](https://cdn.535599.xyz/img/20260524155011709.png)
 
 说白了，Harness Engineering 不是让你写更长的 Prompt，而是让你**把模型缺失的上下文、规范、流程、经验，系统性地管理起来**。它不是银弹，而是一套工程方法论。
 
@@ -171,7 +171,7 @@ oh-my-claudecode 架构：
 
 而 Trellis 的设计思路，是把这三个方向**整合到一个统一的框架里**——既有 Spec 的规范能力，又有 Task 的任务管理，还有 JSONL 的上下文注入，以及 Hooks 的自动化触发。
 
-![ChatGPT Image 2026年5月24日 16_22_50](https://cdn.wcxian.cc/img/20260524162311218.png)
+![ChatGPT Image 2026年5月24日 16_22_50](https://cdn.535599.xyz/img/20260524162311218.png)
 
 ---
 
@@ -390,7 +390,7 @@ Task 有四个状态，每个状态对应不同的自动化行为：
 
 Trellis 定义了一个从初始化到归档的完整六阶段流程（Spec0 — Spec6），覆盖了 AI 辅助开发的完整生命周期。
 
-![ChatGPT Image 2026年5月26日 18_09_03](https://cdn.wcxian.cc/img/20260526180916265.png)
+![ChatGPT Image 2026年5月26日 18_09_03](https://cdn.535599.xyz/img/20260526180916265.png)
 
 ---
 
@@ -405,7 +405,7 @@ cd kuaijin
 trellis init -u wcxian
 ```
 
-![PixPin_2026-05-24_19-41-30](https://cdn.wcxian.cc/img/20260524194152105.png)
+![PixPin_2026-05-24_19-41-30](https://cdn.535599.xyz/img/20260524194152105.png)
 
 执行后目录变化：
 
@@ -448,13 +448,13 @@ AI 会读取你的代码，分析现有模式，生成对应的规范。比如�
 - 参数校验使用 @Valid + BindingResult
 ```
 
-![image-20260524194511874](https://cdn.wcxian.cc/img/20260524195139778.png)
+![image-20260524194511874](https://cdn.535599.xyz/img/20260524195139778.png)
 
-![PixPin_2026-05-24_19-51-03](https://cdn.wcxian.cc/img/20260524195134900.png)
+![PixPin_2026-05-24_19-51-03](https://cdn.535599.xyz/img/20260524195134900.png)
 
 后端开发规范汇总版
 
-https://cdn.wcxian.cc/img/20260524195253281.md
+https://cdn.535599.xyz/img/20260524195253281.md
 
 ### 7.3 创建任务
 
@@ -468,15 +468,15 @@ AI 会和你讨论需求细节，最终生成：
 
 #### **输入需求**
 
-![image-20260526170817512](https://cdn.wcxian.cc/img/20260526170819894.png)
+![image-20260526170817512](https://cdn.535599.xyz/img/20260526170819894.png)
 
 #### **确认需求**
 
-![image-20260526173617222](https://cdn.wcxian.cc/img/20260526181046392.png)
+![image-20260526173617222](https://cdn.535599.xyz/img/20260526181046392.png)
 
 #### **编写design.md 和 implement.md**
 
-![image-20260526173732446](https://cdn.wcxian.cc/img/20260526181049706.png)
+![image-20260526173732446](https://cdn.535599.xyz/img/20260526181049706.png)
 
 ### 7.4 启动开发
 

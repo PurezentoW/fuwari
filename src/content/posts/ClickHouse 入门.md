@@ -2,7 +2,7 @@
 title: 'ClickHouse 入门'
 published: 2026-07-28
 description: '面向 OLAP 场景的开源列式数据库：ClickHouse'
-image: 'https://cdn.wcxian.cc/img/20260728162339359.png'
+image: 'https://cdn.535599.xyz/img/20260728162339359.png'
 tags: ['ClickHouse', 'OLAP', '数据库']
 category: '技术分享'
 draft: false
@@ -98,7 +98,7 @@ ClickHouse 很快,但不是「可以替代所有数据库」的万能工具。
 
 推荐的架构不是「用 ClickHouse 替换 MySQL」,而是:
 
-![ce501fb2-b954-47b2-a9a8-8002f82bd3f3](https://cdn.wcxian.cc/img/20260726141047848.png)
+![ce501fb2-b954-47b2-a9a8-8002f82bd3f3](https://cdn.535599.xyz/img/20260726141047848.png)
 
 ### 1.4 三个可以直接落地的业务案例
 
@@ -301,7 +301,7 @@ curl https://clickhouse.com/ | sh
 ./clickhouse server
 ```
 
-![image-20260724111717800](https://cdn.wcxian.cc/img/20260724111724153.png)
+![image-20260724111717800](https://cdn.535599.xyz/img/20260724111724153.png)
 
 保持当前窗口运行,再打开一个新的 WSL 窗口:
 
@@ -330,7 +330,7 @@ localhost :)
 SELECT version();
 ```
 
-![image-20260724111823732](https://cdn.wcxian.cc/img/20260724111825157.png)
+![image-20260724111823732](https://cdn.535599.xyz/img/20260724111825157.png)
 
 创建测试表:
 
@@ -592,7 +592,7 @@ FROM store_events
 ORDER BY event_time;
 ```
 
-![image-20260724113804938](https://cdn.wcxian.cc/img/20260724113806284.png)
+![image-20260724113804938](https://cdn.535599.xyz/img/20260724113806284.png)
 
 ---
 
@@ -931,11 +931,11 @@ ORDER BY event_date, p99_ms DESC;
 
 ## 7. MySQL vs ClickHouse 概念对比
 
-![de05d8f9-9373-41eb-a0b1-4f8ea83380b6](https://cdn.wcxian.cc/img/20260726151635340.png)
+![de05d8f9-9373-41eb-a0b1-4f8ea83380b6](https://cdn.535599.xyz/img/20260726151635340.png)
 
 ### 7.1 适用场景对比表
 
-![5e717cd7-ee8e-4a10-89da-4524752825f9](https://cdn.wcxian.cc/img/20260726144644559.png)
+![5e717cd7-ee8e-4a10-89da-4524752825f9](https://cdn.535599.xyz/img/20260726144644559.png)
 
 ### 7.2 ClickHouse 的优势与劣势
 
@@ -990,11 +990,11 @@ ORDER BY event_date, p99_ms DESC;
 
 > 写入端 ClickHouse 的批量追加远快于 MySQL;列存的高压缩比让同样数据只占 MySQL 的约 1/6 空间——**这部分差距是结构性的,跟配置无关。**
 
-![示例数据结构](https://cdn.wcxian.cc/img/20260724170339084.png)
+![示例数据结构](https://cdn.535599.xyz/img/20260724170339084.png)
 
-![ClickHouse数据大小](https://cdn.wcxian.cc/img/20260724170345301.png)
+![ClickHouse数据大小](https://cdn.535599.xyz/img/20260724170345301.png)
 
-![Mysql数据大小](https://cdn.wcxian.cc/img/20260724170348431.png)
+![Mysql数据大小](https://cdn.535599.xyz/img/20260724170348431.png)
 
 #### 四类典型查询 + 一个关键变量:`innodb_buffer_pool_size`
 
@@ -1002,13 +1002,13 @@ ORDER BY event_date, p99_ms DESC;
 
 > 📌 **关于测法**:下面的耗时都是**数据库内部执行时间**——ClickHouse 用 `clickhouse-client --time`(native 协议,排除 HTTP 开销),MySQL 用连接内的 `UNIX_TIMESTAMP(NOW(6))` 差值(排除进程启动开销)。两端都充分预热后取稳定值。
 
-![ClickHouse查询](https://cdn.wcxian.cc/img/20260724174136097.png)
+![ClickHouse查询](https://cdn.535599.xyz/img/20260724174136097.png)
 
-![Mysql命中索引查询](https://cdn.wcxian.cc/img/20260724174141921.png)
+![Mysql命中索引查询](https://cdn.535599.xyz/img/20260724174141921.png)
 
-![ClickHouse查询耗时](https://cdn.wcxian.cc/img/20260724174145732.png)
+![ClickHouse查询耗时](https://cdn.535599.xyz/img/20260724174145732.png)
 
-![Mysql无索引查询耗时](https://cdn.wcxian.cc/img/20260724174149318.png)
+![Mysql无索引查询耗时](https://cdn.535599.xyz/img/20260724174149318.png)
 
 测下来发现一个**决定 MySQL 命运的关键变量:`innodb_buffer_pool_size`**(MySQL 用来缓存数据页的内存)。下面分两种场景给出数据:
 

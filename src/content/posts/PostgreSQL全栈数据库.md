@@ -2,7 +2,7 @@
 title: PostgreSQL全栈数据库
 published: 2025-11-24
 description: 'PostgreSQL,一个可以存万物的数据库'
-image: 'https://cdn.wcxian.cc/img/20251123210540923.png'
+image: 'https://cdn.535599.xyz/img/20251123210540923.png'
 tags: [PostgreSQL]
 category: '技术分享'
 draft: false 
@@ -44,7 +44,7 @@ lang: ''
 
 [EDB: Open-Source, Enterprise Postgres Database Management](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
-![image-20251123145158219](https://cdn.wcxian.cc/img/20251123205233312.png)
+![image-20251123145158219](https://cdn.535599.xyz/img/20251123205233312.png)
 
 ### 2.2 连接
 
@@ -56,7 +56,7 @@ lang: ''
 
 我这边使用DBeaver，对postgresql支持比较好
 
-![PixPin_2025-11-23_15-09-43](https://cdn.wcxian.cc/img/20251123205239313.png)
+![PixPin_2025-11-23_15-09-43](https://cdn.535599.xyz/img/20251123205239313.png)
 
 ## 3：对象+关系特性
 
@@ -92,9 +92,9 @@ VALUES ('张三', ('中山路123号', '北京', '北京', '100000'));
 SELECT name, (home_address).city FROM users;
 ```
 
-![PixPin_2025-11-23_15-19-14](https://cdn.wcxian.cc/img/20251123205245580.png)
+![PixPin_2025-11-23_15-19-14](https://cdn.535599.xyz/img/20251123205245580.png)
 
-![PixPin_2025-11-23_15-22-15](https://cdn.wcxian.cc/img/20251123205249390.png)
+![PixPin_2025-11-23_15-22-15](https://cdn.535599.xyz/img/20251123205249390.png)
 
 ### 3.2 继承（Table Inheritance）
 
@@ -137,15 +137,15 @@ SELECT * FROM ONLY employees;
 
 查询员工（包括所有类型的员工）
 
-![PixPin_2025-11-23_15-34-48](https://cdn.wcxian.cc/img/20251123205254374.png)
+![PixPin_2025-11-23_15-34-48](https://cdn.535599.xyz/img/20251123205254374.png)
 
 只查询父表中的基础员工
 
-![PixPin_2025-11-23_15-35-10](https://cdn.wcxian.cc/img/20251123205257175.png)
+![PixPin_2025-11-23_15-35-10](https://cdn.535599.xyz/img/20251123205257175.png)
 
 只查询开发者
 
-![PixPin_2025-11-23_15-36-13](https://cdn.wcxian.cc/img/20251123205301196.png)
+![PixPin_2025-11-23_15-36-13](https://cdn.535599.xyz/img/20251123205301196.png)
 
 ### 3.3 数组类型（Arrays）
 
@@ -170,11 +170,11 @@ SELECT * FROM products WHERE '电子产品' = ANY(tags);
 SELECT name, array_length(tags, 1) FROM products;
 ```
 
-![PixPin_2025-11-23_15-43-12](https://cdn.wcxian.cc/img/20251123205305013.png)
+![PixPin_2025-11-23_15-43-12](https://cdn.535599.xyz/img/20251123205305013.png)
 
 ## 4：替换MongoDB - JSON/JSONB支持
 
-![Mongo进阶- MongoDB体系结构| Java 全栈知识体系](https://cdn.wcxian.cc/img/20251123205308791.png)
+![Mongo进阶- MongoDB体系结构| Java 全栈知识体系](https://cdn.535599.xyz/img/20251123205308791.png)
 
 ### 4.1 JSONB数据类型
 
@@ -225,7 +225,7 @@ VALUES (
 - 如果格式正确，它会将 JSON 文档转换成一种高效的二进制格式存储起来。
 - `JSONB` 相对于另一个类型 `JSON` 的优势在于它**存储效率更高，并且支持索引**，查询速度更快。
 
-![PixPin_2025-11-23_16-12-41](https://cdn.wcxian.cc/img/20251123205313222.png)
+![PixPin_2025-11-23_16-12-41](https://cdn.535599.xyz/img/20251123205313222.png)
 
 ### 4.2 JSONB查询操作
 
@@ -260,7 +260,7 @@ CREATE INDEX idx_documents_user_id ON documents USING gin ((content->'user_id'))
 WHERE content ? 'user_id';
 ```
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20251123205440083.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20251123205440083.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 
 
@@ -300,7 +300,7 @@ SET content = jsonb_set(
 WHERE id = 1;
 ```
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20251123205552310.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20251123205552310.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 
 
@@ -308,7 +308,7 @@ WHERE id = 1;
 
 ## 5：替换Elasticsearch - 全文搜索
 
-![](https://cdn.wcxian.cc/img/20251124115557959.jpg)
+![](https://cdn.535599.xyz/img/20251124115557959.jpg)
 
 要理解 PostgreSQL 的 FTS，首先需要了解几个核心概念：
 
@@ -342,7 +342,7 @@ WHERE to_tsvector('english', title || ' ' || body) @@ to_tsquery('english', 'dat
 
 查询
 
-![PixPin_2025-11-23_21-04-14](https://cdn.wcxian.cc/img/20251123210426556.png)
+![PixPin_2025-11-23_21-04-14](https://cdn.535599.xyz/img/20251123210426556.png)
 
 ```sql
 -- 1. 添加 tsvector 列
@@ -376,11 +376,11 @@ FROM articles
 WHERE tsv @@ to_tsquery('english', 'database & sql');
 ```
 
-![PixPin_2025-11-23_21-02-40](https://cdn.wcxian.cc/img/20251123210255720.png)
+![PixPin_2025-11-23_21-02-40](https://cdn.535599.xyz/img/20251123210255720.png)
 
 
 
-![PixPin_2025-11-23_16-49-27](https://cdn.wcxian.cc/img/20251123210033583.gif)
+![PixPin_2025-11-23_16-49-27](https://cdn.535599.xyz/img/20251123210033583.gif)
 
 中文全文搜索得安装插件，`zhparser`或者 `PGroonga`，因为这边是Windows安装不如Linux简单，这边就不做演示了
 
@@ -388,7 +388,7 @@ WHERE tsv @@ to_tsquery('english', 'database & sql');
 
 ## 6：AI知识库 - 向量搜索支持
 
-![什么是向量搜索？| IBM](https://cdn.wcxian.cc/img/20251123210026199.png)
+![什么是向量搜索？| IBM](https://cdn.535599.xyz/img/20251123210026199.png)
 
 ### 6.1 安装向量扩展pgvector
 
@@ -482,7 +482,7 @@ $$ LANGUAGE plpgsql;
 
 ## 7：定时任务 - pg_cron扩展
 
-![数据库SQL语句定时调度执行-pg_cron-云原生数据库PolarDB-阿里云](https://cdn.wcxian.cc/img/20251123210103032.svg+xml)
+![数据库SQL语句定时调度执行-pg_cron-云原生数据库PolarDB-阿里云](https://cdn.535599.xyz/img/20251123210103032.svg+xml)
 
 ### 7.1 安装和配置pg_cron
 
@@ -527,7 +527,7 @@ SELECT cron.schedule(
 
 查询任务设置
 
-![PixPin_2025-11-23_20-16-06](https://cdn.wcxian.cc/img/20251123210112951.png)
+![PixPin_2025-11-23_20-16-06](https://cdn.535599.xyz/img/20251123210112951.png)
 
 ### 7.4 监控和管理
 
@@ -570,11 +570,11 @@ SELECT * FROM generate_cron_report();
 
 运行情况
 
-![PixPin_2025-11-23_20-17-20](https://cdn.wcxian.cc/img/20251123210116888.png)
+![PixPin_2025-11-23_20-17-20](https://cdn.535599.xyz/img/20251123210116888.png)
 
 效果
 
-![PixPin_2025-11-23_20-15-24](https://cdn.wcxian.cc/img/20251123210138551.png)
+![PixPin_2025-11-23_20-15-24](https://cdn.535599.xyz/img/20251123210138551.png)
 
 
 
@@ -604,7 +604,7 @@ INSERT INTO fast_data (message) VALUES ('test message 1'), ('test message 2');
 SELECT * FROM fast_data;
 ```
 
-![PixPin_2025-11-23_20-27-56](https://cdn.wcxian.cc/img/20251123210122067.png)
+![PixPin_2025-11-23_20-27-56](https://cdn.535599.xyz/img/20251123210122067.png)
 
 | 特性           | UNLOGGED 表                                      | 临时表                                         |
 | :------------- | :----------------------------------------------- | :--------------------------------------------- |
@@ -616,7 +616,7 @@ SELECT * FROM fast_data;
 
 ## 9：数据库变API - PostgREST
 
-![PostgREST Documentation — PostgREST 14 documentation](https://cdn.wcxian.cc/img/20251123210128516.png)
+![PostgREST Documentation — PostgREST 14 documentation](https://cdn.535599.xyz/img/20251123210128516.png)
 
 *PostgREST将PostgreSQL转换为REST API的架构*
 

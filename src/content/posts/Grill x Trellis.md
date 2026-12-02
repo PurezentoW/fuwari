@@ -2,7 +2,7 @@
 title: 'Grill x Trellis'
 published: 2026-06-29
 description: 'Grill-me「动工前对齐纪律」与 Trellis 的「工程治理框架」'
-image: 'https://cdn.wcxian.cc/img/20260629205238355.png'
+image: 'https://cdn.535599.xyz/img/20260629205238355.png'
 tags: ['AI Coding', 'Trellis', 'grill-me']
 category: '技术分享'
 draft: false
@@ -52,7 +52,7 @@ Matt Pocock（TypeScript 圈的大佬，Total TypeScript 作者）在介绍他�
 
 这恰恰是 Trellis 完全没覆盖的环节。Trellis 的强项是"规范注入"——它假设你给的需求是对的，然后约束 AI 按规范产出。**但需求本身对不对，Trellis 不管。**
 
-![一个需求从想法到上线，会翻两次车](https://cdn.wcxian.cc/img/20260628143427507.png)
+![一个需求从想法到上线，会翻两次车](https://cdn.535599.xyz/img/20260628143427507.png)
 
 **`grill-me` 专治第一次翻车，Trellis 专治第二次翻车。** 这就是它们天生一对的根本原因。
 
@@ -64,7 +64,7 @@ Matt Pocock（TypeScript 圈的大佬，Total TypeScript 作者）在介绍他�
 
 [`grill-me`](https://github.com/mattpocock/skills)（GitHub: `mattpocock/skills`）是 Matt Pocock 那套 "Skills for Real Engineers" 里的一个轻量 Skill。整套 Skills 的口号是 "not vibe coding"（拒绝凭感觉编码），而 `grill-me` 是其中**最纯粹、最核心、也最受欢迎的一个**。
 
-![[mattpocock](https://github.com/mattpocock)](https://cdn.wcxian.cc/img/20260628151244146.png)
+![[mattpocock](https://github.com/mattpocock)](https://cdn.535599.xyz/img/20260628151244146.png)
 
 **Grill 的字面意思就是"烤架"——引申为"严加盘问"。**
 
@@ -158,11 +158,11 @@ AI: "打赏"是指用户之间转移积分对吧？
 
 讲完两者，我们把它摊开来看它们怎么接力。
 
-![微信图片_20260502085908_55_1955](https://cdn.wcxian.cc/img/20260625161458380.jpeg)
+![微信图片_20260502085908_55_1955](https://cdn.535599.xyz/img/20260625161458380.jpeg)
 
 ### 4.1 一张图看清分工
 
-![一个需求的完整生命周期](https://cdn.wcxian.cc/img/20260628150924927.png)
+![一个需求的完整生命周期](https://cdn.535599.xyz/img/20260628150924927.png)
 
 **一句话**：`grill-me` 管的是"动工前"，Trellis 管的是"动工后"。中间的交接点，就是盘问结束后凝练出的那份**对齐共识**（你可以把它直接写成 PRD 喂给 Trellis）。
 
@@ -170,7 +170,7 @@ AI: "打赏"是指用户之间转移积分对吧？
 
 `grill-me` 的妙处在于：**它本身很轻，只产出"对齐共识"，不绑定任何后续流程。** 这反而让它能完美地嵌进 Trellis 的任务生命周期，当那个"动手前"的对齐环节：
 
-![grilli-me -> Trellis 接力](https://cdn.wcxian.cc/img/20260628150933564.png)
+![grilli-me -> Trellis 接力](https://cdn.535599.xyz/img/20260628150933564.png)
 
 **关键洞察**：`grill-me` 把"需求到底对不对"这件事在动手前解决掉，Trellis 接手时拿到的就是一个"已经对齐过、没有含糊地带"的需求。Trellis 的 Spec 约束"代码长什么样"，`grill-me` 保证"需求本身没问题"——两者叠加，AI 才既不会跑偏，又不会乱写。
 
@@ -202,7 +202,7 @@ AI: "打赏"是指用户之间转移积分对吧？
 npx skills@latest add mattpocock/skills
 ```
 
-![PixPin_2026-06-28_15-14-34](https://cdn.wcxian.cc/img/20260628151453951.png)
+![PixPin_2026-06-28_15-14-34](https://cdn.535599.xyz/img/20260628151453951.png)
 
 选 Skill 时，**只勾 `grill-me` 就够了**（它属于 productivity 类，不需要跑 `/setup-matt-pocock-skills` 那套 issue tracker 配置，门槛很低）。
 
@@ -228,13 +228,13 @@ trellis init -u yourname
 
 接下来你会经历一场"灵魂拷问"。AI 会一个一个地问你，沿着决策树往下钻。大致会是这样的节奏（每个问题都带着它的推荐答案，你只需确认或修正）：
 
-![PixPin_2026-06-28_14-55-01](https://cdn.wcxian.cc/img/20260628151644367.png)
+![PixPin_2026-06-28_14-55-01](https://cdn.535599.xyz/img/20260628151644367.png)
 
-![image-20260629203717604](https://cdn.wcxian.cc/img/20260629203726623.png)
+![image-20260629203717604](https://cdn.535599.xyz/img/20260629203726623.png)
 
 **这一步结束，你得到的是一份"被盘问得清清楚楚、所有含糊地带都钉死"的需求共识。**
 
-![image-20260629203822749](https://cdn.wcxian.cc/img/20260629203833369.png)
+![image-20260629203822749](https://cdn.535599.xyz/img/20260629203833369.png)
 
 这一步是 Trellis 从来没帮你做过的，而它恰恰是团队里 A 同学和 B 同学产出质量差距的根源——A 同学脑子清楚、自己能把需求想透，B 同学需要被逼着才能想透。**`grill-me` 把 A 同学的"想清楚"能力，变成了一套所有人都能照着走的纪律。**
 
@@ -247,7 +247,7 @@ trellis init -u yourname
 - **手写**：照着盘问记录，把决策整理成 PRD（适合关键需求，你想自己把关）；
 - **让 AI 综合**：直接在同一会话里说"把刚才盘问的所有结论整理成一份 PRD"，AI 会综合整个对话生成。
 
-![PixPin_2026-06-28_15-04-28](https://cdn.wcxian.cc/img/20260628151720125.png)
+![PixPin_2026-06-28_15-04-28](https://cdn.535599.xyz/img/20260628151720125.png)
 
 PRD 长这样：
 
@@ -507,7 +507,7 @@ Trellis 官方文档的原话：
 
 把这套组合放进更大的生态里看：
 
-![grill-me、Trellis 与同类方案对比](https://cdn.wcxian.cc/img/20260628152341993.png)
+![grill-me、Trellis 与同类方案对比](https://cdn.535599.xyz/img/20260628152341993.png)
 
 注意最后一行：**单用 grill-me 在"团队可推广"上是弱的**——因为它是纯个人运行时纪律，不沉淀任何共享物。**只有和 Trellis 结合，盘问纪律才有了团队共享的 Spec 基座托着，才能推广。** 这就是组合的意义。
 
@@ -542,9 +542,9 @@ Trellis 官方文档的原话：
 
 
 
-![image-20260625165343661](https://cdn.wcxian.cc/img/20260625165347314.png)
+![image-20260625165343661](https://cdn.535599.xyz/img/20260625165347314.png)
 
-![image-20260625165405379](https://cdn.wcxian.cc/img/20260625165408603.png)
+![image-20260625165405379](https://cdn.535599.xyz/img/20260625165408603.png)
 
 ## 参考资料
 

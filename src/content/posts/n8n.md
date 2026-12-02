@@ -2,7 +2,7 @@
 title: n8n
 published: 2025-12-29
 description: 'n8n 工作流教程'
-image: 'https://cdn.wcxian.cc/img/20251229150438223.png'
+image: 'https://cdn.535599.xyz/img/20251229150438223.png'
 tags: [n8n,AI]
 category: '技术分享'
 draft: false 
@@ -20,9 +20,9 @@ lang: ''
 
 [n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.](https://github.com/n8n-io/n8n)
 
-![image-20251224170531334](https://cdn.wcxian.cc/img/20251224183127206.png)
+![image-20251224170531334](https://cdn.535599.xyz/img/20251224183127206.png)
 
-![image-20251224183516343](https://cdn.wcxian.cc/img/20251224183519287.png)
+![image-20251224183516343](https://cdn.535599.xyz/img/20251224183519287.png)
 
 ### n8n 的核心特性
 
@@ -74,7 +74,7 @@ return items.map(item => {
 - **多模型支持**: OpenAI、Claude、Gemini、本地模型等
 - **灵活的提示词管理**: 支持动态变量和模板
 
-![image-20251224183526025](https://cdn.wcxian.cc/img/20251224183527798.png)
+![image-20251224183526025](https://cdn.535599.xyz/img/20251224183527798.png)
 
 ### n8n 适合做什么？
 
@@ -82,11 +82,11 @@ n8n 适合一切关于自动化的事情，包括在自动化中使用 AI。
 
 这里有一些官方的例子，比如：
 
-![image-20251224183536482](https://cdn.wcxian.cc/img/20251224183538703.png) ![image-20251224183558949](https://cdn.wcxian.cc/img/20251224183601618.png)
+![image-20251224183536482](https://cdn.535599.xyz/img/20251224183538703.png) ![image-20251224183558949](https://cdn.535599.xyz/img/20251224183601618.png)
 
 
 
-<img src="https://cdn.wcxian.cc/img/20251224183614547.png" alt="image-20251224183611204" style="zoom:62%;" /> ![image-20251224183633611](https://cdn.wcxian.cc/img/20251224183635443.png)
+<img src="https://cdn.535599.xyz/img/20251224183614547.png" alt="image-20251224183611204" style="zoom:62%;" /> ![image-20251224183633611](https://cdn.535599.xyz/img/20251224183635443.png)
 
 
 
@@ -96,7 +96,7 @@ n8n 适合一切关于自动化的事情，包括在自动化中使用 AI。
 
 ### 整体架构
 
-![生成 n8n 架构图](https://cdn.wcxian.cc/img/20251224183647376.png)
+![生成 n8n 架构图](https://cdn.535599.xyz/img/20251224183647376.png)
 
 ### 核心概念
 
@@ -156,7 +156,7 @@ docker run -d \
 2. 创建管理员账号
 3. 进入工作流编辑界面
 
-![image-20251224183705932](https://cdn.wcxian.cc/img/20251224183732696.png)
+![image-20251224183705932](https://cdn.535599.xyz/img/20251224183732696.png)
 
 这边会给你的邮箱发送一个密钥，可以解锁部分付费功能
 
@@ -166,7 +166,7 @@ docker run -d \
 
 ## 核心功能详解
 
-![image-20251224183935334](https://cdn.wcxian.cc/img/20251224183939799.png)
+![image-20251224183935334](https://cdn.535599.xyz/img/20251224183939799.png)
 
 ### 1. 触发器（Triggers）
 
@@ -253,7 +253,7 @@ cron: "*/30 * * * *"
 
 所有的程序运行都需要一个条件触发，当你打开一个画布，选择新增第一个节点时，系统会询问你希望通过什么方式来触发这个程序的运行。
 
-![img](https://cdn.wcxian.cc/img/20251224184133342)
+![img](https://cdn.535599.xyz/img/20251224184133342)
 
 这些选项的含义分别是：
 
@@ -275,7 +275,7 @@ cron: "*/30 * * * *"
 
 所以我们的第一个节点如下图所示：
 
-![image-20251224185244846](https://cdn.wcxian.cc/img/20251224185246874.png)
+![image-20251224185244846](https://cdn.535599.xyz/img/20251224185246874.png)
 
 #### 第二步：如何读取网页的内容？
 
@@ -286,7 +286,7 @@ cron: "*/30 * * * *"
 URL: https://m.okjike.com/users/xxx
 ```
 
-![image-20251224184518805](https://cdn.wcxian.cc/img/20251224184534533.png)
+![image-20251224184518805](https://cdn.535599.xyz/img/20251224184534533.png)
 
 **Step 2: Extract HTML Content 节点**
 
@@ -302,7 +302,7 @@ Extraction Values:
     Return Array: true
 ```
 
-![image-20251224184602477](https://cdn.wcxian.cc/img/20251224184606663.png)
+![image-20251224184602477](https://cdn.535599.xyz/img/20251224184606663.png)
 
 **Step 3: Split Out 节点**
 
@@ -311,7 +311,7 @@ Extraction Values:
 Field to Split Out: 正文, 日期
 ```
 
-![PixPin_2025-12-24_18-48-36](https://cdn.wcxian.cc/img/20251224184945485.png)
+![PixPin_2025-12-24_18-48-36](https://cdn.535599.xyz/img/20251224184945485.png)
 
 **Step 4: Export to Excel 节点**
 
@@ -321,15 +321,15 @@ Fields to Export: date, content
 File Name: jike_dynamic.xlsx
 ```
 
-![image-20251224185007998](https://cdn.wcxian.cc/img/20251224185010868.png)
+![image-20251224185007998](https://cdn.535599.xyz/img/20251224185010868.png)
 
 
 
-![img](https://cdn.wcxian.cc/img/20251224185029967)
+![img](https://cdn.535599.xyz/img/20251224185029967)
 
 #### 工作流
 
-![img](https://cdn.wcxian.cc/img/20251224185050374)
+![img](https://cdn.535599.xyz/img/20251224185050374)
 
 ---
 
@@ -341,11 +341,11 @@ File Name: jike_dynamic.xlsx
 
 这边我导了一份我们的工单excel给他，分析一下工单内容，然后判断一下是什么问题
 
-![img](https://cdn.wcxian.cc/img/20251224185111895)
+![img](https://cdn.535599.xyz/img/20251224185111895)
 
 核心是这个循环
 
-![img](https://cdn.wcxian.cc/img/20251224185133236)
+![img](https://cdn.535599.xyz/img/20251224185133236)
 
 #### 提示词设计
 
@@ -365,7 +365,7 @@ File Name: jike_dynamic.xlsx
 2. **参数传递**: 使用 `{{变量名}}` 语法引用上游节点的数据
 3. **结果回写**: 使用唯一标识符（如工单编号）关联更新结果
 
-![image-20251224181542347](https://cdn.wcxian.cc/img/20251224185142185.png)
+![image-20251224181542347](https://cdn.535599.xyz/img/20251224185142185.png)
 
 ### 案例 3：多系统协同工作流（MCP 协议）
 
@@ -488,7 +488,7 @@ API Scopes:
 Settings → Executions → 选择执行记录 → 查看 Logs
 ```
 
-![img](https://cdn.wcxian.cc/img/20251224185147091)
+![img](https://cdn.535599.xyz/img/20251224185147091)
 
 #### 性能监控
 
@@ -546,19 +546,19 @@ Workflow Settings → Save Execution Progress: Enabled
 
 ## 舆情分析系统
 
-![image-20251229143310408](https://cdn.wcxian.cc/img/20251229143317547.png)
+![image-20251229143310408](https://cdn.535599.xyz/img/20251229143317547.png)
 
 
 
 
 
-![image-20251229143823151](https://cdn.wcxian.cc/img/20251229145146715.png)
+![image-20251229143823151](https://cdn.535599.xyz/img/20251229145146715.png)
 
-![PixPin_2025-12-29_14-45-24](https://cdn.wcxian.cc/img/20251229145158927.png)
+![PixPin_2025-12-29_14-45-24](https://cdn.535599.xyz/img/20251229145158927.png)
 
 [final_report_研究近3年的中国无人值守商店经营情况_20251217_081307.html](D:\Downloads\final_report_研究近3年的中国无人值守商店经营情况_20251217_081307.html)
 
-![image-20251229145644906](https://cdn.wcxian.cc/img/20251229145648147.png)
+![image-20251229145644906](https://cdn.535599.xyz/img/20251229145648147.png)
 
 ## 参考资料
 

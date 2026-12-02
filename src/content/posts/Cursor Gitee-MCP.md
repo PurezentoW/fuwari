@@ -2,7 +2,7 @@
 title: Cursor Gitee-MCP来写一个贪吃蛇游戏
 published: 2025-03-27
 description: 'Cursor+Gitee-MCP 是一个基于 Gitee 和 MCP 的开源项目，旨在通过 Gitee 和 MCP 来实现代码托管和项目管理。'
-image: 'https://cdn.wcxian.cc/img/20250828154958279.png'
+image: 'https://cdn.535599.xyz/img/20250828154958279.png'
 tags: [AI, Gitee, MCP]
 category: 技术分享
 draft: false 
@@ -16,7 +16,7 @@ lang: ''
 
 MCP（模型上下文协议）是一种让AI大语言模型（如ChatGPT、Claude）与外部数据源、工具无缝交互的“万能翻译协议”。它像一座桥梁，帮助AI理解并操作你的本地文件、数据库、日历甚至第三方服务（如GitHub、邮件系统），而无需手动编写代码。
 
-![MCP 架构图](https://cdn.wcxian.cc/img/20250327104106398.png)
+![MCP 架构图](https://cdn.535599.xyz/img/20250327104106398.png)
 
 总共分为了下面五个部分：
 
@@ -74,11 +74,11 @@ MCP（模型上下文协议）是一种让AI大语言模型（如ChatGPT、Claud
 
 - Function Call
 
-![Image](https://cdn.wcxian.cc/img/202503272145961.png)
+![Image](https://cdn.535599.xyz/img/202503272145961.png)
 
 - MCP Server
 
-![Image](https://cdn.wcxian.cc/img/202503272147748.png)
+![Image](https://cdn.535599.xyz/img/202503272147748.png)
 
 
 
@@ -91,7 +91,7 @@ MCP（模型上下文协议）是一种让AI大语言模型（如ChatGPT、Claud
 - 注册 Gitee 账号：[gitee.com/signup](https://link.juejin.cn/?target=https%3A%2F%2Fgitee.com%2Fsignup)
 - 创建私人令牌（需`projects`、`pull_requests`、`issues`、`notes`、`groups`等权限）
 
-![image-20250326105011271](https://cdn.wcxian.cc/img/20250327104120498.png)
+![image-20250326105011271](https://cdn.535599.xyz/img/20250327104120498.png)
 
 - 安装 Gitee MCP Server
 
@@ -103,7 +103,7 @@ MCP（模型上下文协议）是一种让AI大语言模型（如ChatGPT、Claud
 
 我这边是windows，直接安装完以后，他会自己添加到PATH
 
-![image-20250326105415160](https://cdn.wcxian.cc/img/20250327104125964.png)
+![image-20250326105415160](https://cdn.535599.xyz/img/20250327104125964.png)
 
 用go安装mcp-gitee
 
@@ -144,7 +144,7 @@ Version: 0.1.6
 
 到这里可能会用不上，具体不知道什么原因，好像是cursor的bug
 
-![image](https://cdn.wcxian.cc/img/20250327104130246.png)
+![image](https://cdn.535599.xyz/img/20250327104130246.png)
 
 
 
@@ -154,15 +154,15 @@ Version: 0.1.6
 
 看到刚才添加的 GiteeMCP 前有绿色圆点即代表开启成功
 
-![image-20250326110408594](https://cdn.wcxian.cc/img/20250327104133160.png)
+![image-20250326110408594](https://cdn.535599.xyz/img/20250327104133160.png)
 
 测试一下，在 Cursor Chat 里输入「Gitee 上有什么通知」，如果 MCP tool 正确调用，说明配置完成。
 
-![image-20250326113746385](https://cdn.wcxian.cc/img/20250327104136001.png)
+![image-20250326113746385](https://cdn.535599.xyz/img/20250327104136001.png)
 
 按一下run tool
 
-![image-20250326113821995](https://cdn.wcxian.cc/img/20250327104138408.png)
+![image-20250326113821995](https://cdn.535599.xyz/img/20250327104138408.png)
 
 查询到信息
 
@@ -170,27 +170,27 @@ Version: 0.1.6
 
 - 创建 Gitee 仓库
 
-![image-20250326114755199](https://cdn.wcxian.cc/img/20250327104143877.png)
+![image-20250326114755199](https://cdn.535599.xyz/img/20250327104143877.png)
 
 - 批量创建 Issue
 
-![image-20250326115047689](https://cdn.wcxian.cc/img/20250327104147959.png)
+![image-20250326115047689](https://cdn.535599.xyz/img/20250327104147959.png)
 
 - 实现issues
 
-![image-20250326120536575](https://cdn.wcxian.cc/img/20250327104150977.png)
+![image-20250326120536575](https://cdn.535599.xyz/img/20250327104150977.png)
 
 - 提交代码
 
-![image-20250326134746773](https://cdn.wcxian.cc/img/20250327104154202.png)
+![image-20250326134746773](https://cdn.535599.xyz/img/20250327104154202.png)
 
 - 解决bug和feature
 
-![image-20250326135922035](https://cdn.wcxian.cc/img/20250327104157140.png)
+![image-20250326135922035](https://cdn.535599.xyz/img/20250327104157140.png)
 
 - 运行游戏
 
-![image-20250326134647050](https://cdn.wcxian.cc/img/20250327104159758.png)
+![image-20250326134647050](https://cdn.535599.xyz/img/20250327104159758.png)
 
 ### MCP在智能零售中的应用场景
 
@@ -237,7 +237,7 @@ MCP连接店内AR设备、电子价签和会员系统：
 
 [cline/mcp-marketplace: This is the official repository for submitting MCP servers to be included in Cline's MCP Marketplace. If you’ve built an MCP server and want it to be discoverable and easily installable by millions of developers using Cline, submit your server here.](https://github.com/cline/mcp-marketplace)
 
-![image-20250327104040147](https://cdn.wcxian.cc/img/20250327104203563.png)
+![image-20250327104040147](https://cdn.535599.xyz/img/20250327104203563.png)
 
 ### 参考资料：
 

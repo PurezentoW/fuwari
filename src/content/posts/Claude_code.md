@@ -2,7 +2,7 @@
 title: Claude Code
 published: 2025-09-28
 description: 'Claude Code介绍和使用'
-image: 'https://cdn.wcxian.cc/img/20250928150000109.png'
+image: 'https://cdn.535599.xyz/img/20250928150000109.png'
 tags: [Claude Code,MCP,Vibe Code]
 category: '技术分享'
 draft: false 
@@ -73,7 +73,7 @@ Claude Code 通过强大的功能集重新定义了 AI 辅助开发体验，以�
 - 从 nodejs.org 下载并安装最新版本的 Node.js，按照安装向导完成设置。https://nodejs.org/zh-cn/download
 - 使用nvm安装 [coreybutler/nvm-windows: A node.js version management utility for Windows. Ironically written in Go.](https://github.com/coreybutler/nvm-windows)
 
-![image-20250922214123857](https://cdn.wcxian.cc/img/20250928133521464.png)
+![image-20250922214123857](https://cdn.535599.xyz/img/20250928133521464.png)
 
 #### **安装 Claude Code**
 
@@ -83,13 +83,13 @@ Claude Code 通过强大的功能集重新定义了 AI 辅助开发体验，以�
 npm install -g @anthropic-ai/claude-code
 ```
 
-![image-20250928133612731](https://cdn.wcxian.cc/img/20250928135907072.png)
+![image-20250928133612731](https://cdn.535599.xyz/img/20250928135907072.png)
 
 ```bash
 claude
 ```
 
-![image-20250922214434687](https://cdn.wcxian.cc/img/20250928133754894.png)
+![image-20250922214434687](https://cdn.535599.xyz/img/20250928133754894.png)
 
 Claude 访问比较麻烦，收费也比较贵，所以需要引入其他的工具
 
@@ -108,7 +108,7 @@ Claude 访问比较麻烦，收费也比较贵，所以需要引入其他的工�
 
 [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router)
 
-![img](https://cdn.wcxian.cc/img/20250928133807123.png)
+![img](https://cdn.535599.xyz/img/20250928133807123.png)
 
 - **安装 CCR**：克隆并设置 CCR 仓库：
 
@@ -142,9 +142,9 @@ npm install
 npx zcf
 ```
 
-![image-20250922215055121](https://cdn.wcxian.cc/img/20250928133841871.png)
+![image-20250922215055121](https://cdn.535599.xyz/img/20250928133841871.png)
 
-![image-20250922215218853](https://cdn.wcxian.cc/img/20250928133846188.png)
+![image-20250922215218853](https://cdn.535599.xyz/img/20250928133846188.png)
 
 配置CCR模型，这边我用了一个魔搭的api，每天有2000次免费的api调用
 
@@ -152,9 +152,9 @@ https://modelscope.cn/
 
 注册一个账号，绑定一下阿里云，就能使用每日2000次的调用
 
-![image-20250922220010810](https://cdn.wcxian.cc/img/20250928133900817.png)
+![image-20250922220010810](https://cdn.535599.xyz/img/20250928133900817.png)
 
-![image-20250922215354266](https://cdn.wcxian.cc/img/20250928133906198.png)
+![image-20250922215354266](https://cdn.535599.xyz/img/20250928133906198.png)
 
 #### 启动
 
@@ -164,7 +164,7 @@ claude
 
 启动页面，这边就是通过代理接入我们配置的模型
 
-![image-20250922220306579](https://cdn.wcxian.cc/img/20250928133917825.png)
+![image-20250922220306579](https://cdn.535599.xyz/img/20250928133917825.png)
 
 
 
@@ -214,11 +214,11 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 | 子目录/CLAUDE.md           | 针对特定子模块/功能的独立配置（优先于父级配置加载）  |
 | ~/.claude/CLAUDE.md        | 用户全局默认配置，适用于所有 Claude 会话的基线设定   |
 
-![image-20250923112917998](https://cdn.wcxian.cc/img/20250928133935380.png)
+![image-20250923112917998](https://cdn.535599.xyz/img/20250928133935380.png)
 
 **这边是我新建的一个空的springboot项目，直接生成的文档**
 
-![image-20250923113346491](https://cdn.wcxian.cc/img/20250928133943694.png)
+![image-20250923113346491](https://cdn.535599.xyz/img/20250928133943694.png)
 
 ### 生成PRD
 
@@ -239,7 +239,7 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 
 期间我发现他使用了mysql，这时候我打算让他换成postgresql，直接esc，然后让他改成postgresql
 
-![image-20250923162617999](https://cdn.wcxian.cc/img/20250928135516185.png)
+![image-20250923162617999](https://cdn.535599.xyz/img/20250928135516185.png)
 
 ### 使用验证机制
 
@@ -247,21 +247,21 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 - AI 会迭代执行直到全部通过
 - 确保首次生成就是可用代码
 
-![image-20250923170609654](https://cdn.wcxian.cc/img/20250928135521386.png)
+![image-20250923170609654](https://cdn.535599.xyz/img/20250928135521386.png)
 
 修改完成后，自动校验
 
-![image-20250923171344204](https://cdn.wcxian.cc/img/20250928135527101.png)
+![image-20250923171344204](https://cdn.535599.xyz/img/20250928135527101.png)
 
 ### 修改框架
 
 修改为mybatis-plus
 
-![image-20250923171246164](https://cdn.wcxian.cc/img/20250928135531752.png)
+![image-20250923171246164](https://cdn.535599.xyz/img/20250928135531752.png)
 
 
 
-![image-20250923192357628](https://cdn.wcxian.cc/img/20250928135535734.png)
+![image-20250923192357628](https://cdn.535599.xyz/img/20250928135535734.png)
 
 ### 新增需求
 
@@ -271,7 +271,7 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 再帮我实现微博热搜的数据采集，地址是https://s.weibo.com/top/summary?cate=realtimehot
 ```
 
-![image-20250923192517456](https://cdn.wcxian.cc/img/20250928135541713.png)
+![image-20250923192517456](https://cdn.535599.xyz/img/20250928135541713.png)
 
 但是微博热搜有反爬虫，所以我找了一段开源代码给他参考,这边他黏贴代码就会变成代码块
 
@@ -281,7 +281,7 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 
 后面我让他又爬了csdn和什么值得买
 
-![image-20250926110350669](https://cdn.wcxian.cc/img/20250928135550105.png)
+![image-20250926110350669](https://cdn.535599.xyz/img/20250928135550105.png)
 
 ### 生成前端项目
 
@@ -291,17 +291,17 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 
 这里使用他的另一个能力，就是可以支持粘贴图片，可以让Claude根据图片来完成任务，上传后的图片不会直接显示出来，而是会用`[Image #id]`的占位符替代。
 
-![image-20250926110614424](https://cdn.wcxian.cc/img/20250928135558314.png)
+![image-20250926110614424](https://cdn.535599.xyz/img/20250928135558314.png)
 
 
 
 ## 5. 效果展示
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20250928135727930.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20250928135727930.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 生成新的文档
 
-![image-20250926190027911](https://cdn.wcxian.cc/img/20250928135753965.png)
+![image-20250926190027911](https://cdn.535599.xyz/img/20250928135753965.png)
 
 
 
@@ -309,7 +309,7 @@ CLAUDE.md 文件是 Claude Code 的核心特性之一，充当项目专属的上
 
 Token消耗
 
-![image-20250926183445789](https://cdn.wcxian.cc/img/20250928135806951.png)
+![image-20250926183445789](https://cdn.535599.xyz/img/20250928135806951.png)
 
 
 
@@ -368,7 +368,7 @@ Claude Code默认很谨慎，不会随便执行危险操作，但你可以精确
 
 Claude Code 提供了一个 `/compact` 压缩命令：
 
-![img](https://cdn.wcxian.cc/img/20250928135811999.png)
+![img](https://cdn.535599.xyz/img/20250928135811999.png)
 
 它会清除对话历史记录，但保留上下文中的摘要。
 

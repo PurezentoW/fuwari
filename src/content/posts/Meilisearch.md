@@ -2,7 +2,7 @@
 title: meilisearch的使用
 published: 2025-05-27
 description: 'Meilisearch的安装和使用'
-image: 'https://cdn.wcxian.cc/img/20250828154108954.png'
+image: 'https://cdn.535599.xyz/img/20250828154108954.png'
 tags: [meilisearch, Search]
 category: '技术分享'
 draft: false 
@@ -16,7 +16,7 @@ lang: ''
 
 那么，有没有一种搜索引擎能够兼顾速度、准确性、易用性和可扩展性呢？今天给大家推荐一款强大的开源搜索引擎 - Meilisearch。
 
-![img](https://cdn.wcxian.cc/img/20250527143225303.gif)
+![img](https://cdn.535599.xyz/img/20250527143225303.gif)
 
 ## Meilisearch 简介
 
@@ -33,7 +33,7 @@ Meilisearch 之所以受到很多开发者喜爱，主要有以下几个特点�
 5. **开发者友好**：它提供了清晰的 REST API，并且有各种主流编程语言的官方和社区 SDK (软件开发工具包)，方便你把它集成到自己的网站或应用中。
 6. **轻量级**：它对资源的消耗相对较低，部署起来比较方便。
 
-![star-history-2025527](https://cdn.wcxian.cc/img/20250527143232410.png)
+![star-history-2025527](https://cdn.535599.xyz/img/20250527143232410.png)
 
 
 
@@ -102,11 +102,11 @@ getmeili/meilisearch:v1.14
 
 等待下载镜像以后，运行起来显示这个就算启动成功了
 
-![image-20250527105424768](https://cdn.wcxian.cc/img/20250527143242285.png)
+![image-20250527105424768](https://cdn.535599.xyz/img/20250527143242285.png)
 
 访问页面 http://192.168.1.147:7700/
 
-![image-20250527105717374](https://cdn.wcxian.cc/img/20250527143247471.png)
+![image-20250527105717374](https://cdn.535599.xyz/img/20250527143247471.png)
 
 ## JAVA集成
 
@@ -331,25 +331,25 @@ goods4.json 快进商店体验店
 
 #### 创建索引
 
-![image-20250527111941435](https://cdn.wcxian.cc/img/20250527143256642.png)
+![image-20250527111941435](https://cdn.535599.xyz/img/20250527143256642.png)
 
 回到web页面，输入你设置的key，如果前面没有设置，这里就不会弹出来
 
-![image-20250527112231345](https://cdn.wcxian.cc/img/20250527143303142.png)
+![image-20250527112231345](https://cdn.535599.xyz/img/20250527143303142.png)
 
 商品数据
 
 这边看到有1327条数据
 
-![image-20250527112453603](https://cdn.wcxian.cc/img/20250527143309550.png)
+![image-20250527112453603](https://cdn.535599.xyz/img/20250527143309550.png)
 
 #### 删除索引
 
-![image-20250527112631574](https://cdn.wcxian.cc/img/20250527143313535.png)
+![image-20250527112631574](https://cdn.535599.xyz/img/20250527143313535.png)
 
 #### 获取索引设置
 
-![image-20250527112845048](https://cdn.wcxian.cc/img/20250527143317165.png)
+![image-20250527112845048](https://cdn.535599.xyz/img/20250527143317165.png)
 
 ```json
 {
@@ -410,7 +410,7 @@ settings.setFilterableAttributes(new String[]{"productCategoryName"});
 1. **`settings.setFilterableAttributes(new String[]{"productCategoryName"});`**: 将 `productCategoryName` 设置为可过滤属性。 这允许用户根据产品分类名称来过滤搜索结果。
 2. **`settings.setSortableAttributes(new String[]{"price"});`**: 将 `price` 设置为可排序属性。 这允许用户根据价格对搜索结果进行排序。
 
-![image-20250527113131917](https://cdn.wcxian.cc/img/20250527143322461.png)
+![image-20250527113131917](https://cdn.535599.xyz/img/20250527143322461.png)
 
 #### 搜索商品
 
@@ -738,7 +738,7 @@ input[type="text"]:focus {
 
 ```
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/bandicam%202025-05-27%2016-25-07-534.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/bandicam%202025-05-27%2016-25-07-534.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 
 

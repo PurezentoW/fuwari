@@ -2,7 +2,7 @@
 title: 缓存预热
 published: 2025-10-27
 description: '多级缓存和缓存预热'
-image: 'https://cdn.wcxian.cc/img/20251027231556811.png'
+image: 'https://cdn.535599.xyz/img/20251027231556811.png'
 tags: [Redis]
 category: '技术分享'
 draft: false 
@@ -813,9 +813,9 @@ public RedisCacheManager redisCacheManager() {
 }
 ```
 
-![image-20251026154102433](https://cdn.wcxian.cc/img/20251026154616584.png)
+![image-20251026154102433](https://cdn.535599.xyz/img/20251026154616584.png)
 
-![image-20251026154127051](https://cdn.wcxian.cc/img/20251026154619938.png)
+![image-20251026154127051](https://cdn.535599.xyz/img/20251026154619938.png)
 
 ## 项目实践指南
 
@@ -828,7 +828,7 @@ public RedisCacheManager redisCacheManager() {
 curl -X DELETE http://localhost:8080/api/cache/all
 ```
 
-![image-20251026132632783](https://cdn.wcxian.cc/img/20251026141247862.png)
+![image-20251026132632783](https://cdn.535599.xyz/img/20251026141247862.png)
 
 ```bash
 # 第一次查询商品详情（从数据库加载）
@@ -836,7 +836,7 @@ time curl http://localhost:8080/api/products/1
 # 预期响应时间: 50-150ms（数据库查询 + 缓存写入）
 ```
 
-![image-20251026132751238](https://cdn.wcxian.cc/img/20251026141317938.png)
+![image-20251026132751238](https://cdn.535599.xyz/img/20251026141317938.png)
 
 #### 第二次访问（L1缓存命中）
 
@@ -846,7 +846,7 @@ time curl http://localhost:8080/api/products/1
 # 预期响应时间: < 1ms（本地缓存命中）
 ```
 
-#### ![image-20251026132825589](https://cdn.wcxian.cc/img/20251026141320422.png)跨节点缓存效果
+#### ![image-20251026132825589](https://cdn.535599.xyz/img/20251026141320422.png)跨节点缓存效果
 
 ```bash
 # 在另一个应用实例中查询（L2缓存命中）

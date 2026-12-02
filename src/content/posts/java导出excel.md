@@ -2,7 +2,7 @@
 title: java导出excel
 published: 2025-06-30
 description: ''
-image: 'https://cdn.wcxian.cc/img/20250828153640978.png'
+image: 'https://cdn.535599.xyz/img/20250828153640978.png'
 tags: [java, easyexcel]
 category: '技术分享'
 draft: false 
@@ -186,7 +186,7 @@ private static <T> void pageExcelWriter(
 
 日志输出：
 
-![image-20250625233548656](https://cdn.wcxian.cc/img/20250626185549901.png)
+![image-20250625233548656](https://cdn.535599.xyz/img/20250626185549901.png)
 
 > 先读后写版(查询和写入用时差距不大是因为读写在同一台电脑上)（MySQL）
 
@@ -314,7 +314,7 @@ private static <T> void pageExcelWriterParallel(
     - 详细的日志记录（包括总耗时、查询耗时、写入耗时）便于性能瓶颈定位和优化。
     - 并行处理（`parallelNum`控制线程数）提高数据查询和写入效率，但需注意控制并行数避免资源耗尽。
 
-![image-20250625234411116](https://cdn.wcxian.cc/img/20250626185557572.png)
+![image-20250625234411116](https://cdn.535599.xyz/img/20250626185557572.png)
 
 
 
@@ -398,7 +398,7 @@ private static <T> void pageExcelWriterParallel(ExcelWriter excelWriter, int par
     - **自动化**：自动分sheet避免单个sheet行数超限问题（Excel格式限制）。
     - **易用性**：业务层只需关注查询条件，无需关心Excel写入细节。
 
-![image-20250626231745411](https://cdn.wcxian.cc/img/20250630111232413.png)
+![image-20250626231745411](https://cdn.535599.xyz/img/20250630111232413.png)
 
 第四版：流式查询导出
 
@@ -503,7 +503,7 @@ public long pageForFetch(Wrapper<T> wrapper, Consumer<IPage<T>> pageConsumer) {
 }
 ```
 
-![image-20250627005137223](https://cdn.wcxian.cc/img/20250630111226359.png)
+![image-20250627005137223](https://cdn.535599.xyz/img/20250630111226359.png)
 
 ### 另一个思路：打成zip包
 
@@ -569,9 +569,9 @@ public void excuteAsyncTask(Map<String, Object> map, CountDownLatch cdl) {
 }
 ```
 
-![image-20250627012007033](https://cdn.wcxian.cc/img/20250630111222660.png)
+![image-20250627012007033](https://cdn.535599.xyz/img/20250630111222660.png)
 
-![image-20250627012053914](https://cdn.wcxian.cc/img/20250630111218618.png)
+![image-20250627012053914](https://cdn.535599.xyz/img/20250630111218618.png)
 
 
 

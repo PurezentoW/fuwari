@@ -2,7 +2,7 @@
 title: Cloudflare R2 Workers 搭建在线网盘
 published: 2025-07-30
 description: ''
-image: 'https://cdn.wcxian.cc/img/20250828153336785.png'
+image: 'https://cdn.535599.xyz/img/20250828153336785.png'
 tags: [Cloudflare,Workers]
 category: '技术分享'
 draft: false 
@@ -20,7 +20,7 @@ Cloudflare 是一家提供网站加速和安全服务的公司。主要功能包
 
 
 
-![img](https://cdn.wcxian.cc/img/20250725232201487.png)
+![img](https://cdn.535599.xyz/img/20250725232201487.png)
 
 它可以免费CDN加速，同时也可以隐藏我们服务器的真实ip地址，还能免费开启攻击防御。
 
@@ -55,17 +55,17 @@ Cloudflare R2 主要靠存储容量收费，10G 以内是免费的，对于写�
 
 和其他 CF 免费服务不同，**R2 超出免费额度后不是自动停用等待下个月额度恢复，而是扣钱按量付费**，因此需要绑定一个支付手段。因为我之前在 CF 购买域名添加了 paypal (绑定招行的人民币借记卡)，因此可以直接使用 paypal。（实际上给的免费额度也十分充裕，对于个人乃至一大坨人使用的图床已经足够了）
 
-![image-20250725210753490](https://cdn.wcxian.cc/img/20250725232208133.png)
+![image-20250725210753490](https://cdn.535599.xyz/img/20250725232208133.png)
 
 ### 创建 R2 储存桶
 
 前往 Cloudflare R2 新建一个 R2 储存桶。
 
-![image-20250725140047125](https://cdn.wcxian.cc/img/20250725232211333.png)
+![image-20250725140047125](https://cdn.535599.xyz/img/20250725232211333.png)
 
 设置你的存储桶名，名称随意设置，然后点击创建。
 
-![image-20250725140239298](https://cdn.wcxian.cc/img/20250725232214506.png)
+![image-20250725140239298](https://cdn.535599.xyz/img/20250725232214506.png)
 
 - 存储桶名称：自己填写
 - 位置：**亚太地区** 或 **北美洲西部** (实际速度差不多)
@@ -81,13 +81,13 @@ Cloudflare R2 主要靠存储容量收费，10G 以内是免费的，对于写�
 https://pub-*****.r2.dev
 ```
 
-![image-20250725142731633](https://cdn.wcxian.cc/img/20250725232217583.png)
+![image-20250725142731633](https://cdn.535599.xyz/img/20250725232217583.png)
 
 ### 使用自定义域访问
 
 **（第二种方法，推荐使用）** 使用R2的 自定义域名 您的存储桶的内容将可以通过该域公开访问。连接的网站还可以受益于 Cloudflare 功能，如机器人管理、访问和缓存。
 
-![image-20250725143106417](https://cdn.wcxian.cc/img/20250725232220433.png)
+![image-20250725143106417](https://cdn.535599.xyz/img/20250725232220433.png)
 
 ![image-20250725143142794](https://img2.wcxian.cc/img/2025/07/3f6996a3807903f9d38a74dfb3941457.png)
 
@@ -101,13 +101,13 @@ https://pub-*****.r2.dev
 
 ### 创建站点
 
-![image-20250725140904848](https://cdn.wcxian.cc/img/20250725232223603.png)
+![image-20250725140904848](https://cdn.535599.xyz/img/20250725232223603.png)
 
-![image-20250725143340327](https://cdn.wcxian.cc/img/20250725232226686.png)
+![image-20250725143340327](https://cdn.535599.xyz/img/20250725232226686.png)
 
 前往 Cloudflare Pages，新建站点，选择连接到 Git，并选择刚刚 Fork 的仓库。点击开始设置。
 
-![image-20250725143450092](https://cdn.wcxian.cc/img/20250725232229438.png)
+![image-20250725143450092](https://cdn.535599.xyz/img/20250725232229438.png)
 
 ### 环境变量
 
@@ -122,29 +122,29 @@ https://pub-*****.r2.dev
 
 项目名称可自行修改，其它项目保持默认设置。点击环境变量并添加如下变量，自用只需要设置个管理员账号就行。
 
-![image-20250725165256006](https://cdn.wcxian.cc/img/20250725232234254.png)
+![image-20250725165256006](https://cdn.535599.xyz/img/20250725232234254.png)
 
 ### 部署成功
 
-![image-20250725143854632](https://cdn.wcxian.cc/img/20250725232237436.png)
+![image-20250725143854632](https://cdn.535599.xyz/img/20250725232237436.png)
 
 ### 绑定 R2 储存桶
 
 前往 Pages > cloudflare-r2-oss > 设置 > 函数 > R2 储存桶绑定，绑定对应的 R2 储存桶，变量名称为 BUCKET。
 
-![image-20250725144801141](https://cdn.wcxian.cc/img/20250725232240361.png)
+![image-20250725144801141](https://cdn.535599.xyz/img/20250725232240361.png)
 
 ### 重新部署
 
 在部署页面点击重新部署按钮，完成设置后即可正式使用。
 
-![image-20250725144928314](https://cdn.wcxian.cc/img/20250725232242913.png)
+![image-20250725144928314](https://cdn.535599.xyz/img/20250725232242913.png)
 
 ### 设置自定义域名
 
 因为我的域名就在cloudflare,所以可以直接一键设置域名，设置完就自动有https
 
-![image-20250725145105169](https://cdn.wcxian.cc/img/20250725232245556.png)
+![image-20250725145105169](https://cdn.535599.xyz/img/20250725232245556.png)
 
 ## 4.在线网盘
 
@@ -154,7 +154,7 @@ https://pan.wcxian.cc/
 
 [/ - 优雅的 Cloudflare R2 网盘文件库](https://pan.wcxian.cc/)
 
-![image-20250725212130895](https://cdn.wcxian.cc/img/20250725232248612.png)
+![image-20250725212130895](https://cdn.535599.xyz/img/20250725232248612.png)
 
 
 <iframe width="100%" height="468" src="https://img.wcxian.cc/video/bandicam%202025-07-25%2022-47-32-184.mp4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
@@ -166,11 +166,11 @@ https://pan.wcxian.cc/
 超过 300 MB 的文件仅支持通过 S3 兼容性 API 或 Workers 进行上传。
 因此，建议采用 PicList 方案进行设置，详情请参考本篇博文 PicList - 一款高效的云存储和图片托管平台管理工具。
 
-![image-20250727210951564](https://cdn.wcxian.cc/img/20250727212242288.png)
+![image-20250727210951564](https://cdn.535599.xyz/img/20250727212242288.png)
 
-![image-20250727210542347](https://cdn.wcxian.cc/img/20250727212245877.png)
+![image-20250727210542347](https://cdn.535599.xyz/img/20250727212245877.png)
 
-![image-20250727212101268](https://cdn.wcxian.cc/img/20250727212248644.png)
+![image-20250727212101268](https://cdn.535599.xyz/img/20250727212248644.png)
 
 图床配置名=随意设置
 应用密钥ID=访问密钥 ID

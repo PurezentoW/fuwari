@@ -2,7 +2,7 @@
 title: AI视频稽查系统
 published: 2026-11-23
 description: AI 视频稽查
-image: 'https://cdn.wcxian.cc/img/20261124095047127.png'
+image: 'https://cdn.535599.xyz/img/20261124095047127.png'
 tags: ['AI', '视频稽查', 'JEV']
 category: '技术分享'
 draft: false 
@@ -24,7 +24,7 @@ lang: zh-CN
 
 **能不能从一段监控里自动筛出值得人看的片段，并把证据帧、出入记录、AI 判断和人工结论放在同一条时间线上？**
 
-![image-20261123000402994](https://cdn.wcxian.cc/img/20261123000405117.png)
+![image-20261123000402994](https://cdn.535599.xyz/img/20261123000405117.png)
 
 ---
 
@@ -32,7 +32,7 @@ lang: zh-CN
 
 **视觉模型只描述看到了什么，规则给出保守结论，Jev 给出带概率的第二意见，最终结论留给人。**
 
-![image-20261122232805719](https://cdn.wcxian.cc/img/20261122232815109.png)
+![image-20261122232805719](https://cdn.535599.xyz/img/20261122232815109.png)
 
 ---
 
@@ -58,7 +58,7 @@ lang: zh-CN
 
 ## 3. 整体架构
 
-![image-20261122233057529](https://cdn.wcxian.cc/img/20261122233103651.png)
+![image-20261122233057529](https://cdn.535599.xyz/img/20261122233103651.png)
 
 几个决定：
 
@@ -96,7 +96,7 @@ return [Frame(index / sample_fps, path) for index, path in enumerate(paths)]
 - **时间戳由我们算，不让模型猜**，发送时和图片一起告诉模型；
 - Web 默认长边缩到 768，否则 12 GB 显存扛不住 2K 原图。
 
-![image-20261123000529644](https://cdn.wcxian.cc/img/20261123000533880.png)
+![image-20261123000529644](https://cdn.535599.xyz/img/20261123000533880.png)
 
 ### 4.2 事件类型是有限集合
 
@@ -199,7 +199,7 @@ except ModelError as exc:
 
 对齐只需要一个参数：**视频起始时刻**。前端把视频事件和业务记录合并排序，每条都能"播放此处视频"。Excel 时间不带时区，**两边都加 `Z` 当 UTC 解析，相减得到的秒数就和浏览器时区无关**；后端也会拒绝带时区偏移的校准值。超出视频范围的记录保留，标注"视频开始前"或"视频结束后"。
 
-![image-20261123000723234](https://cdn.wcxian.cc/img/20261123000726660.png)
+![image-20261123000723234](https://cdn.535599.xyz/img/20261123000726660.png)
 
 ### 7.2 交叉验证的思路
 
@@ -226,7 +226,7 @@ except ModelError as exc:
 
 之所以叫"第二意见"：规则保证不越界，Jev 负责给出更有区分度的判断，**两者不一致的任务恰好最值得人看**。
 
-![image-20261123000744187](https://cdn.wcxian.cc/img/20261123000745446.png)
+![image-20261123000744187](https://cdn.535599.xyz/img/20261123000745446.png)
 
 ### 8.2 证据包：只发文字，先脱敏
 
@@ -299,13 +299,13 @@ Jev 判了 HIGH 而守卫不放行时，降为 MEDIUM 或 UNKNOWN，并把原判
 DeepSeek：
 
 <iframe width="560" height="315"
-src="https://cdn.wcxian.cc/img/20261122235005987.mp4"
+src="https://cdn.535599.xyz/img/20261122235005987.mp4"
 frameborder="0" allowfullscreen></iframe>
 
 qwen3-vl:4b：
 
 <iframe width="560" height="315"
-src="https://cdn.wcxian.cc/img/20261122235318831.mp4"
+src="https://cdn.535599.xyz/img/20261122235318831.mp4"
 frameborder="0" allowfullscreen></iframe>
 
 ### 10.1 视觉模型

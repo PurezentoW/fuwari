@@ -2,7 +2,7 @@
 title: CLI-Anything
 published: 2026-04-24
 description: cli-anything 适配禅道实现cli化
-image: 'https://cdn.wcxian.cc/img/20260424190535379.png'
+image: 'https://cdn.535599.xyz/img/20260424190535379.png'
 tags: [CLI,ZenTao,CLI-Anything]
 category: '技术分享'
 draft: false 
@@ -14,7 +14,7 @@ CLI 这个计算机世界里最古老的交互方式，正在迎来一轮新的�
 
 最近这段时间，越来越多的大厂和开源项目都开始重新加码 CLI。原因并不复杂。GUI 是给人设计的，强调视觉、拖拽、按钮和菜单；而 CLI 天然就是文本输入、结构化参数、明确输出、可组合调用。对大模型来说，后者往往比前者更容易理解，也更容易稳定执行。
 
-![image.png](https://cdn.wcxian.cc/img/20260424181621256.png)
+![image.png](https://cdn.535599.xyz/img/20260424181621256.png)
 
 
 也正因为这样，最近出现了一类非常有意思的项目，不是去重新发明一个新的协议，而是**把原本没有命令行界面的软件，重新组织成 CLI**。`CLI Anything` 就是这里面讨论度非常高的代表。
@@ -103,11 +103,11 @@ CLI 的另一个核心优势，是它天然适合进入脚本和流水线。
 
 所以不是 CLI 一定取代 GUI 或 MCP，而是到了 Agent 时代，CLI 的价值第一次被大规模重新看见了。
 
-![image (2)](https://cdn.wcxian.cc/img/20260424161430275.png)
+![image (2)](https://cdn.535599.xyz/img/20260424161430275.png)
 
 ## CLI Anything 是什么
 
-![image-20260424190511584](https://cdn.wcxian.cc/img/20260424190517329.png)
+![image-20260424190511584](https://cdn.535599.xyz/img/20260424190517329.png)
 
 理解了为什么 CLI 重要，再来看 `CLI Anything` 就很自然了。
 
@@ -149,7 +149,7 @@ some-cli task create --project 7 --name "修复登录问题"
 
 [HKUDS/CLI-Anything: "让所有软件都能被 Agent 驱动"](https://github.com/HKUDS/CLI-Anything)
 
-![image.png|697](https://cdn.wcxian.cc/img/20260424181858024.png)
+![image.png|697](https://cdn.535599.xyz/img/20260424181858024.png)
 
 
 ### 1. 准备环境
@@ -168,7 +168,7 @@ some-cli task create --project 7 --name "修复登录问题"
 
 安装完成后，重启对应的 Agent 工具。
 
-![PixPin_2026-04-16_10-39-45](https://cdn.wcxian.cc/img/20260424150942002.jpg)
+![PixPin_2026-04-16_10-39-45](https://cdn.535599.xyz/img/20260424150942002.jpg)
 
 ### 2. 准备目标软件源码
 
@@ -194,7 +194,7 @@ cd <目标项目目录>
 
 我这边使用了我们在用的12.5.3版本，实际最新的已经到22了，支持MCP和RESTful
 
-![image-20260424151633780](https://cdn.wcxian.cc/img/20260424151635084.png)
+![image-20260424151633780](https://cdn.535599.xyz/img/20260424151635084.png)
 
 ### 3. 执行 CLI Anything 的核心命令
 
@@ -208,11 +208,11 @@ cd <目标项目目录>
 
 在这个阶段，Agent 会开始执行一整套相对复杂的流程，包括源码分析、命令设计、实现、测试和文档生成。你可以把它理解成“让 Agent 帮你给一个项目补出 CLI 层”。
 
-![解析禅道源码](https://cdn.wcxian.cc/img/20260424161441311.jpg)
+![解析禅道源码](https://cdn.535599.xyz/img/20260424161441311.jpg)
 
 ### 4. 等待生成结果并检查交付物
 
-![PixPin_2026-04-16_11-24-59](https://cdn.wcxian.cc/img/20260424161444940.jpg)
+![PixPin_2026-04-16_11-24-59](https://cdn.535599.xyz/img/20260424161444940.jpg)
 
 生成完成后，通常不会只有一个可执行文件，而是一整套交付内容。以常见产物来看，一般会包括：
 
@@ -235,7 +235,7 @@ cd <目标项目目录>
 
 `HARNESS.md` 的价值就在这里。它不是面向最终用户的功能文档，而是面向 Agent 的执行上下文。你可以把它理解成：CLI Anything 不只是帮你生成一个 CLI，还顺手帮你把“AI 以后应该如何继续维护和使用这个 CLI”这套规则也沉淀了下来。
 
-![image (1)](https://cdn.wcxian.cc/img/20260424161450554.png)
+![image (1)](https://cdn.535599.xyz/img/20260424161450554.png)
 
 也就是说，`CLI Anything` 交付的不是“一个命令”，而是“一个可持续维护的 CLI 工程骨架”。
 
@@ -484,14 +484,14 @@ cli-anything-zentao story list --product <产品ID> --type all
 cli-anything-zentao task list --project <项目ID>
 ```
 
-![image-20260424155006797](https://cdn.wcxian.cc/img/20260424155014804.png)
+![image-20260424155006797](https://cdn.535599.xyz/img/20260424155014804.png)
 
 ```powershell
 ##查询周报
 cli-anything-zentao task list --project 7 --assigned-to wcxian --begin-date 2026-04-13 --end-date 2026-04-17 --date-field finishedDate
 ```
 
-![image-20260424155153436](https://cdn.wcxian.cc/img/20260424161502551.png)
+![image-20260424155153436](https://cdn.535599.xyz/img/20260424161502551.png)
 
 #### BUG管理
 
@@ -499,7 +499,7 @@ cli-anything-zentao task list --project 7 --assigned-to wcxian --begin-date 2026
 cli-anything-zentao bug list --product <产品ID> --begin-date 2026-04-12 --end-date 2026-04-18 --date-field openedDate
 ```
 
-![image-20260424155420076](https://cdn.wcxian.cc/img/20260424161505300.png)
+![image-20260424155420076](https://cdn.535599.xyz/img/20260424161505300.png)
 
 ### 接入Openclaw
 

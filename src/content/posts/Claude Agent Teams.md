@@ -2,7 +2,7 @@
 title: Claude Code Agent Teams
 published: 2026-03-26
 description: 'Agent Teams是 Claude Code 的实验性多智能体协作能力。'
-image: 'https://cdn.wcxian.cc/img/20260326095851207.png'
+image: 'https://cdn.535599.xyz/img/20260326095851207.png'
 tags: [AI, Claude, Agent, Teams]
 category: '技术分享'
 draft: false 
@@ -35,7 +35,7 @@ lang: zh-CN
 
 **Agent Teams 目前仍然是实验性功能**，但已经非常适合复杂开发任务、并行研究、批量审查和大规模重构这类工作。
 
-![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.wcxian.cc/img/20260322150133837.png)
+![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.535599.xyz/img/20260322150133837.png)
 
 ---
 
@@ -193,7 +193,7 @@ Agent Teams 把这些内容分散到不同 teammate 的独立上下文中，Team
 
 ## 4. 启用方式与基础配置
 
-![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.wcxian.cc/img/20260322150128923.png)
+![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.535599.xyz/img/20260322150128923.png)
 
 ### 4.1 启用实验功能
 
@@ -231,7 +231,7 @@ PS C:\Users\Administrator> claude --version
 - 默认是 `auto`
 - 如果终端支持，可以使用 `tmux` 相关模式看到分屏效果
 
-![图像](https://cdn.wcxian.cc/img/20260324171559096.jpg)
+![图像](https://cdn.535599.xyz/img/20260324171559096.jpg)
 
 需要注意的是，官方当前明确提到：
 
@@ -279,7 +279,7 @@ PS C:\Users\Administrator> claude --version
 请确认我的以下请求。请以产品经理的身份回复我。我会提供一个主题，您将协助我根据以下标题编写一份PRD文档：主题、简介、问题陈述、目标与目的、用户故事、技术需求、收益、关键绩效指标（KPI）、开发风险、结论。在我针对某个具体主题、功能或开发请求您编写之前，请不要主动撰写任何PRD文档。
 ```
 
-![PixPin_2026-03-22_14-08-54](https://cdn.wcxian.cc/img/20260322140911380.png)
+![PixPin_2026-03-22_14-08-54](https://cdn.535599.xyz/img/20260322140911380.png)
 
 ### 5.2 阶段二：按文件归属并行实现
 
@@ -309,25 +309,25 @@ PS C:\Users\Administrator> claude --version
 
 #### team-leader(项目管理)
 
-![PixPin_2026-03-22_14-22-01](https://cdn.wcxian.cc/img/20260322150122438.png)
+![PixPin_2026-03-22_14-22-01](https://cdn.535599.xyz/img/20260322150122438.png)
 
 #### Architect（架构师）
 
-![PixPin_2026-03-22_14-22-51](https://cdn.wcxian.cc/img/20260322150117302.png)
+![PixPin_2026-03-22_14-22-51](https://cdn.535599.xyz/img/20260322150117302.png)
 
 #### Dev（开发人员）
 
 **backend-dev\miniprogram-dev\ui-designer\web-dev**
 
-![PixPin_2026-03-22_14-23-54](https://cdn.wcxian.cc/img/20260322150112482.png)
+![PixPin_2026-03-22_14-23-54](https://cdn.535599.xyz/img/20260322150112482.png)
 
 #### 团队协作
 
-![PixPin_2026-03-22_14-26-51](https://cdn.wcxian.cc/img/20260322142754406.gif)
+![PixPin_2026-03-22_14-26-51](https://cdn.535599.xyz/img/20260322142754406.gif)
 
 ### 5.3 阶段三：汇总与回归
 
-![PixPin_2026-03-22_14-59-37](https://cdn.wcxian.cc/img/20260322150056692.png)
+![PixPin_2026-03-22_14-59-37](https://cdn.535599.xyz/img/20260322150056692.png)
 
 
 
@@ -355,22 +355,22 @@ PS C:\Users\Administrator> claude --version
 
 
 效果
-![image-20260325162724245](https://cdn.wcxian.cc/img/20260325163027451.png)
+![image-20260325162724245](https://cdn.535599.xyz/img/20260325163027451.png)
 
 
 
-![PixPin_2026-03-25_16-28-26](https://cdn.wcxian.cc/img/20260325163032733.gif)
+![PixPin_2026-03-25_16-28-26](https://cdn.535599.xyz/img/20260325163032733.gif)
 
 
 
-<iframe width="100%" height="468" src="https://cdn.wcxian.cc/img/20260325163103626.mp4" title="video player" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="468" src="https://cdn.535599.xyz/img/20260325163103626.mp4" title="video player" frameborder="0" allowfullscreen></iframe>
 
 
 ---
 
 ## 6. 适用场景
 
-![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.wcxian.cc/img/20260322150151222.png)
+![claude-4-6-agent-teams-how-to-use-guide 图示](https://cdn.535599.xyz/img/20260322150151222.png)
 
 ### 场景一：多角度代码审查
 
